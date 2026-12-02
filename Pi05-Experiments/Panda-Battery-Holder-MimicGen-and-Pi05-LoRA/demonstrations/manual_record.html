@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panda 배터리 홀더 시범 녹화</title>
+  <style>
+    body { background:#111719; color:#edf2ee; font:16px/1.55 system-ui,sans-serif; margin:0; }
+    main { max-width:1080px; margin:32px auto; padding:0 20px; }
+    h1 { font-size:clamp(22px,4vw,32px); margin:0; }
+    p { margin:.5em 0 1em; }
+    img { display:block; width:100%; background:#223334; aspect-ratio:3; border-radius:10px; }
+    .views { display:grid; grid-template-columns:repeat(3,1fr); text-align:center; margin:.45rem 0 1rem; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; }
+    button { font:inherit; color:#edf2ee; background:#263738; border:1px solid #536d68; padding:8px 12px; border-radius:7px; cursor:pointer; }
+    button:disabled { opacity:.45; cursor:default; }
+    #save { background:#276049; }
+    #status { background:#202b2c; border-radius:8px; padding:9px 12px; }
+    #error { color:#ffd58f; min-height:1.5em; }
+    kbd { color:#cdf3d2; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Panda 배터리 홀더 시범 녹화</h1>
+  <p>밝은 테이블에서 홀더를 집어 반대편 어두운 테이블에 놓으세요.</p>
+  <img id="view" alt="배터리 홀더 시뮬레이션 카메라">
+  <div class="views"><span>위에서 본 장면</span><span>외부 카메라</span><span>손목 카메라</span></div>
+  <p><kbd>↑ ↓ ← →</kbd> 평면 이동 · <kbd>R/F</kbd> 위/아래 · <kbd>Z/X</kbd> 손목 돌리기 · <kbd>Shift</kbd> 미세 조정 · <kbd>Space</kbd> 집게</p>
+  <div class="controls" aria-label="집게 이동">
+    <button data-move="ArrowUp">↑ 앞</button><button data-move="ArrowDown">↓ 뒤</button>
+    <button data-move="ArrowLeft">← 왼쪽</button><button data-move="ArrowRight">→ 오른쪽</button>
+    <button data-move="KeyR">높이 올리기 (R)</button><button data-move="KeyF">높이 내리기 (F)</button>
+    <button data-move="KeyZ">손목 회전 (Z)</button><button data-move="KeyX">손목 회전 (X)</button>
+    <label><input id="fine" type="checkbox">미세 조정</label>
+  </div>
+  <div class="controls">
+    <button data-operation="toggle">집게 열기·닫기</button>
+    <button data-operation="settle">내려놓은 뒤 잠깐 기다리기</button>
+    <button id="save" data-operation="save" disabled>성공 시범 저장</button>
+    <button data-operation="restart">이 위치 다시 시작</button>
+    <button data-operation="next">다음 시작 위치</button>
+  </div>
+  <p id="status" role="status">장면을 불러오는 중</p>
+  <p id="error" role="alert"></p>
+</main>
+<script>
+  const pressed = new Set();
+  const watching = location.hash === "#watch";
+  if (watching) {
+    document.querySelector("h1").textContent = "Panda 홀더 집기 · 실시간 화면";
+    document.querySelectorAll(".controls, p:has(kbd)").forEach(el => el.hidden = true);
+    document.querySelectorAll(".controls").forEach(el => el.style.display = "none");
+  }
+  const moves = {
+    ArrowUp:[1,0,0,0], ArrowDown:[-1,0,0,0], ArrowLeft:[0,1,0,0], ArrowRight:[0,-1,0,0],
+    KeyR:[0,0,1,0], KeyF:[0,0,-1,0], KeyZ:[0,0,0,1], KeyX:[0,0,0,-1]
+  };
+  const controls = new Set(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight","KeyR","KeyF","KeyZ","KeyX","Space","ShiftLeft","ShiftRight"]);
+  let pending = false;
+  let state;
+  const error = document.querySelector("#error");
+  async function update(operation, params = {}) {
+    if (pending || (watching && operation)) return;
+    pending = true;
+    try {
+      const response = await fetch(operation ? "/" : "/state", operation ? {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({operation, ...params}),
+      } : {});
+      const item = await response.json();
+      if (!response.ok) throw new Error(item.error);
+      state = item;
+      document.querySelector("#view").src = "data:image/jpeg;base64," + item.image;
+      document.querySelector("#save").disabled = !item.placed || item.saved;
+      document.querySelector("#status").textContent =
+        "시드 " + item.seed + " · 조종 " + item.steps + "스텝 · 집게 " + (item.closed ? "닫힘" : "열림") +
+        " · 들어 올리기 " + (item.lifted ? "완료" : "대기") +
+        " · 놓기 " + (item.placed ? "완료" : "대기") + " · 저장 " + item.saved_count + "판";
+      error.textContent = "";
+    } catch (exception) {
+      error.textContent = exception.message;
+    } finally {
+      pending = false;
+    }
+  }
+  function move(keys, shift) {
+    if (!state || state.saved || pending) return;
+    const delta = [0,0,0,0];
+    for (const key of keys) if (moves[key]) {
+      moves[key].forEach((v,i) => { delta[i] += v; });
+    }
+    if (delta.some(Boolean)) update("advance", {direction:delta.slice(0,3), turn:delta[3],
+      fine:shift || document.querySelector("#fine").checked});
+  }
+  window.addEventListener("keydown", event => {
+    if (!controls.has(event.code)) return;
+    event.preventDefault();
+    if (event.code === "Space") {
+      if (!event.repeat) update("toggle");
+    } else {
+      pressed.add(event.code);
+      if (moves[event.code] && !event.repeat) move(pressed, event.shiftKey);
+    }
+  });
+  window.addEventListener("keyup", event => pressed.delete(event.code));
+  window.addEventListener("blur", () => pressed.clear());
+  document.querySelectorAll("[data-operation]").forEach(button => button.onclick = () => update(button.dataset.operation));
+  document.querySelectorAll("[data-move]").forEach(button => button.onclick = event => move([button.dataset.move], event.shiftKey));
+  setInterval(() => {
+    if (pressed.size) move(pressed, pressed.has("ShiftLeft") || pressed.has("ShiftRight"));
+  }, 140);
+  update();
+  if (watching) setInterval(() => update(), 450);
+</script>
+</body>
+</html>

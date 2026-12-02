@@ -1,0 +1,357 @@
+{
+  "task": "pick_place_battery_holder_two_tables",
+  "robot": "Panda",
+  "provenance": "scripted",
+  "human_teleoperated": false,
+  "objects_per_episode": 1,
+  "screening_attempts": 18,
+  "screening_successes": 14,
+  "sampling": "seeded placements; select spatially separated successes, rebuild each independently",
+  "action_space": "7D normalized OSC_POSE: delta position, delta rotation, gripper command",
+  "cameras": "128x128 uint8 RGB, robosuite observable orientation, pre-action frames",
+  "episodes": [
+    {
+      "seed": 41002,
+      "steps": 530,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.3260928081370229,
+        0.3190901298808818,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2425085932842561,
+        -0.356996318324162,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.3365720562403739,
+        0.3227825777414507,
+        0.832660701363771
+      ],
+      "before_closing_target_m": [
+        0.3313515742988301,
+        0.32197896674983645,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41004,
+      "steps": 445,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.2911343099698095,
+        0.3873840731586805,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2425344640943932,
+        -0.3560085530244191,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.29769730748837653,
+        0.38815454869945143,
+        0.8327191245176867
+      ],
+      "before_closing_target_m": [
+        0.2964095476888409,
+        0.3902427209172734,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41005,
+      "steps": 569,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.30904922612985364,
+        0.3938418346490342,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.24344927929897725,
+        -0.355639523262537,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.31056098244266356,
+        0.3927161774130088,
+        0.8326545309848551
+      ],
+      "before_closing_target_m": [
+        0.3135944770788041,
+        0.3977585544259732,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41006,
+      "steps": 622,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.15867733256770097,
+        0.3419347337550354,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25291662546853,
+        -0.35361123151614055,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.1597228903487897,
+        0.3436019519003022,
+        0.8326775712037207
+      ],
+      "before_closing_target_m": [
+        0.16068671733329515,
+        0.34758826122589803,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41007,
+      "steps": 516,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.25128226311605717,
+        0.3881926711192759,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.23985127917145943,
+        -0.35389673614042044,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.2643450426704515,
+        0.39980317685200506,
+        0.8330953356179865
+      ],
+      "before_closing_target_m": [
+        0.25659830798513883,
+        0.3909746968110895,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41009,
+      "steps": 562,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.2740448162648953,
+        0.38550277825708873,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2870100556415281,
+        -0.44140870696097134,
+        0.8279989274604146
+      ],
+      "before_closing_pad_m": [
+        0.272033841357719,
+        0.3862588804380526,
+        0.8326451159378527
+      ],
+      "before_closing_target_m": [
+        0.274578551317265,
+        0.3914789916814798,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41014,
+      "steps": 606,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.19956404635150088,
+        0.38991673596692034,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25159901999267736,
+        -0.35402474786166843,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.19865768806241216,
+        0.3918639449053588,
+        0.8326695061462224
+      ],
+      "before_closing_target_m": [
+        0.20011168073464675,
+        0.3958916917477104,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41015,
+      "steps": 555,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.18962215705860677,
+        0.3273152359585695,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25163453899595534,
+        -0.3536191919908098,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.19462648438871616,
+        0.33180329936517416,
+        0.8326719544644624
+      ],
+      "before_closing_target_m": [
+        0.19357543561839252,
+        0.3318287255873089,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41016,
+      "steps": 586,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.2708058581072299,
+        0.35095506704713947,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.28876418820779526,
+        -0.44385425757258,
+        0.8279989234380152
+      ],
+      "before_closing_pad_m": [
+        0.26787677415437333,
+        0.3499898324208489,
+        0.8326334089107643
+      ],
+      "before_closing_target_m": [
+        0.271284257976937,
+        0.35693596443504577,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 41017,
+      "steps": 612,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.1857943387478907,
+        0.3592688551048834,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25321070662154416,
+        -0.35349874591721137,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.18614983778708905,
+        0.36058207740762144,
+        0.8326721876446963
+      ],
+      "before_closing_target_m": [
+        0.18763138914374058,
+        0.36498070645476177,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    }
+  ],
+  "closest_pair_xy_m": 0.01719273292984734,
+  "total_steps": 5603,
+  "instruction": "Pick up the black battery holder from the light wooden table and place it on the dark table on the other side of the robot."
+}

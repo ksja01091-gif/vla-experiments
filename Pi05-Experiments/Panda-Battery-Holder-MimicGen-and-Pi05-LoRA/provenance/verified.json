@@ -1,0 +1,37 @@
+{
+  "source": "Panda_Holder_10_MimicGen_Sources.hdf5",
+  "source_sha256": "e2a05fdd560a11b74ba83973cdc2fc108fc7aff14ffb6937a3071a33ddff8ee1",
+  "source_count": 10,
+  "source_provenance": "scripted",
+  "attempts": [
+    {
+      "seed": 52000,
+      "success": true,
+      "lifted": true,
+      "steps": 598,
+      "source_indices": [
+        2,
+        2
+      ],
+      "start_m": [
+        0.33838298147332446,
+        0.3161504026953533,
+        0.8279986783030041
+      ],
+      "source_seeds": [
+        41005,
+        41005
+      ],
+      "nearest_source_xy_distance_m": 0.01263686498154004
+    }
+  ],
+  "file": "Panda_Holder_MimicGen_seed52000.h5",
+  "end_m": [
+    0.24105806705636176,
+    -0.3579097218082541,
+    0.8279989879375577
+  ],
+  "replay_lifted": true,
+  "replay_placed": true,
+  "input_alignment": "external and wrist RGB before actions[t]"
+}
