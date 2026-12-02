@@ -1,5 +1,12 @@
 # Panda 배터리 홀더 옮기기 · π0.5 · 원본 성공 시범 10판
 
+| 같은 초기 배치 50개 | 집기 | 4cm 이상 들기 | 반대 테이블에 놓기 |
+| --- | ---: | ---: | ---: |
+| BC-RNN | 0/50 | 0/50 | 0/50 |
+| π0.5 + LoRA | 5/50 | 2/50 | 0/50 (0%) |
+
+A100에서 2,000회 업데이트에 18.2분이 걸렸다. GPU에 할당된 텐서 메모리의 최대값은 22.51 GiB였다. 시드별 홀더 시작 좌표가 BC-RNN 평가와 일치하는지 대조했고 영상 50개의 프레임 수를 검증했다. [시드별 결과](eval50.csv) · [카메라 두 대로 찍은 평가 영상 50개](videos/) · [학습 곡선](history.jsonl)
+
 성공 시범 10판만으로 사전학습된 π0.5를 파인튜닝하면, 새로운 배치에서 홀더를 집어 반대편 테이블에 놓을 수 있는지 보는 실험이다. 학습과 평가는 모두 MuJoCo에서 수집한 관찰을 사용한다. [팀 W&B 실험 로그](https://forge.coreweave.com/wandb/gist-infonet/xenoarm-proposal/runs/panda-holder-pi05-original10-s777-2k-v1)
 
 | 구분 | 설정 |
@@ -15,3 +22,4 @@
 학습 전 자료 검사는 `pi05_10_prepare.py`, 모델과 LoRA 설정은 `pi05_10_policy.py`, 성공 판정과 두 카메라 영상 기록은 `pi05_10_eval.py`에 있다. 모델이 받는 로봇 상태·행동의 범위는 학습 시범에서 계산한다. 모델 입력에 시뮬레이터가 알고 있는 홀더의 정답 위치는 넣지 않는다.
 
 기본 가중치는 SHA-256 `0eb11ca9587678c1d2ef8cf32807c29f8ce53a2bfdfc1aa4a4c96f16fca59b0f`로 확인한다. HPC의 LeRobot 소스 리비전은 `83883ae60a8e1682552b6853e4170c74d83a4525`이다. [π0.5 기본 가중치](https://huggingface.co/lerobot/pi05_base) · [Physical Intelligence 공식 코드](https://github.com/Physical-Intelligence/openpi)
+
