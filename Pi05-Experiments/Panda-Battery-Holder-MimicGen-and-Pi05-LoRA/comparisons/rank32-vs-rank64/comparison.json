@@ -1,0 +1,42 @@
+{
+  "grasped": {
+    "rank32": 5,
+    "rank64": 6,
+    "both": 2,
+    "rank32_only": [
+      9,
+      27,
+      43
+    ],
+    "rank64_only": [
+      6,
+      11,
+      16,
+      20
+    ],
+    "difference_percentage_points": 2
+  },
+  "lifted": {
+    "rank32": 2,
+    "rank64": 5,
+    "both": 1,
+    "rank32_only": [
+      27
+    ],
+    "rank64_only": [
+      6,
+      12,
+      16,
+      20
+    ],
+    "difference_percentage_points": 6
+  },
+  "placed": {
+    "rank32": 0,
+    "rank64": 0,
+    "both": 0,
+    "rank32_only": [],
+    "rank64_only": [],
+    "difference_percentage_points": 0
+  }
+}
