@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from tempfile import TemporaryDirectory
 
 import wandb
 
@@ -43,8 +44,10 @@ def main(root):
         run.log({"eval/episodes": episodes, **metrics})
         run.summary.update(metrics)
     verified = wandb.Api(timeout=30).run(f"gist-infonet/xenoarm-proposal/{run_id}")
-    assert verified.summary["eval/trials"] == 50
-    assert verified.summary["eval/placed"] == result["placed"]
+    with TemporaryDirectory() as tmp:
+        with verified.file("wandb-summary.json").download(root=tmp) as stream:
+            saved = json.load(stream)
+    assert saved["eval/trials"] == 50 and saved["eval/placed"] == result["placed"]
     entries = [item.manifest.entries for item in verified.logged_artifacts()
                if "eval/episodes.table.json" in item.manifest.entries]
     assert any(sum(name.endswith(".mp4") for name in entry) == 50 for entry in entries)
