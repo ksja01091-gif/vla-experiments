@@ -1,0 +1,15 @@
+{
+  "train_seed": 777,
+  "steps": 2000,
+  "batch": 8,
+  "seq_len": 10,
+  "total_source_steps": 5603,
+  "lr": 0.0001,
+  "hidden": 400,
+  "layers": 2,
+  "model": "robomimic RNNGMMActorNetwork; ResNet18 per camera",
+  "task": "single battery holder, opposite table",
+  "epochs_protocol": "fixed final checkpoint",
+  "train_seconds": 102.95303066982888,
+  "vram_mib": 947.1298828125
+}
