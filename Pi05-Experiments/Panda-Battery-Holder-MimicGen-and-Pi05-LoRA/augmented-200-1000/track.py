@@ -17,7 +17,7 @@ def load(path):
 def start(suffix, title, **config):
     marker = root / f"wandb-{suffix}.url"
     run = wandb.init(entity="gist-infonet",project="xenoarm-proposal",group=group,
-        id=f"{group}-{suffix}",resume="allow" if marker.exists() else None,name=title,config=config,dir=str(root))
+        id=f"{group}-{suffix}",resume="allow",name=title,config=config,dir=str(root))
     if run.url:
         marker.write_text(run.url)
     print(run.url,flush=True)
@@ -25,7 +25,7 @@ def start(suffix, title, **config):
 
 
 def generation():
-    with start("generation","Panda holder | MimicGen | paired 50 → verified 200 / 1000",
+    with start("generation","Panda holder | MimicGen | 200 / 500 / 700 / 1000",
                scripted_sources=10, pilot_seeds="61000–61049", target_verified=1000) as run:
         last = None
         while True:
@@ -88,8 +88,15 @@ def policy(n,rank, training_only=False):
 if __name__ == "__main__":
     if sys.argv[1:] == ["early-200-r32"]:
         policy(200, 32, training_only=True)
-    else:
-        generation()
-        for n in (200,1000):
+    elif sys.argv[1:] == ["policies"]:
+        for n in (200,500,700,1000):
             for rank in (32,64):
+                marker = root/f".uploaded-aug{n}-r{rank}"
+                if marker.exists():
+                    continue
                 policy(n,rank)
+                marker.touch()
+    elif sys.argv[1:] in ([], ["generation"]):
+        generation()
+    else:
+        raise SystemExit("Expected generation, policies, or early-200-r32")

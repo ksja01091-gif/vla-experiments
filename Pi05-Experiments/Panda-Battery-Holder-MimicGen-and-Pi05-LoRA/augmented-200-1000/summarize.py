@@ -1,5 +1,6 @@
 """Compare seed-level outcomes against the original10 baseline and verify saved videos."""
 import csv
+import fcntl
 import json
 import subprocess
 import sys
@@ -38,7 +39,25 @@ assert tr["seed"] == 777 and tr["rank"] == rank and tr["updates"] == 2000
 entry = dict(generated=n, original=10, rank=rank, grasp=results["grasped"],lift=results["lifted"],
     place=results["placed"],n_eval=50,training_seconds=tr["training_seconds"],peak_gib=tr["peak_allocated_gib"],
     baseline_original10=read_json(base/"results.json")["placed"], video_count=50)
-(run/"verified_summary.json").write_text(json.dumps(entry,indent=2))
-all_entries = [read_json(p) for p in sorted(root.glob("pi05_aug*_rank*/verified_summary.json"))]
-(root/"comparison.json").write_text(json.dumps(all_entries,indent=2))
+def publish(path, value):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(value, indent=2))
+    temp.replace(path)
+
+
+with (root/"comparison.lock").open("a") as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    publish(run/"verified_summary.json", entry)
+    all_entries = [read_json(p) for p in root.glob("pi05_aug*_rank*/verified_summary.json")]
+    publish(root/"comparison.json", sorted(all_entries, key=lambda e: (e["generated"], e["rank"])))
+    pair = [root/f"pi05_aug{size}_rank{rank}" for size in (500, 1000)]
+    if all((folder/"verified_summary.json").is_file() for folder in pair):
+        groups = {"both": [], "only_500": [], "only_1000": [], "neither": []}
+        for seed in range(50):
+            a, b = [read_json(folder/"episodes"/f"{seed}.json") for folder in pair]
+            np.testing.assert_allclose(a["start_xyz"], b["start_xyz"], rtol=0, atol=1e-7)
+            key = ("neither", "only_1000", "only_500", "both")[2*int(a["placed"])+int(b["placed"])]
+            groups[key].append(seed)
+        publish(root/f"paired_500_vs_1000_rank{rank}.json", {"metric": "placed", "rank": rank,
+            "counts": {k: len(v) for k, v in groups.items()}, "seeds": groups})
 print("VERIFIED",entry,flush=True)
