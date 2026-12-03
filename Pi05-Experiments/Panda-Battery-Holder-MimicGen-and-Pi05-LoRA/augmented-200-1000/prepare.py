@@ -1,4 +1,6 @@
 """Prepare two nested training sets without duplicating the 1000-episode image corpus."""
+import fcntl
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -86,6 +88,19 @@ def setup(n, rank):
 
 if __name__ == "__main__":
     n = int(sys.argv[1])
-    prepare(n)
-    for rank in (32,64):
-        setup(n,rank)
+    manifest = ROOT / f"dataset{n}.json"
+    signature = hashlib.sha256(manifest.read_bytes()).hexdigest()
+    ready = ROOT / f"training_data_{n}" / "ready.sha256"
+    with (ROOT / f"prepare_{n}.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if ready.exists():
+            if ready.read_text().strip() != signature:
+                raise RuntimeError(f"The source manifest changed for prepared dataset {n}")
+            print(f"Reusing prepared {n}+10 episodes")
+        else:
+            prepare(n)
+            for rank in (32, 64):
+                setup(n, rank)
+            tmp = ready.with_suffix(".tmp")
+            tmp.write_text(signature + "\n")
+            tmp.replace(ready)

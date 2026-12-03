@@ -1,5 +1,6 @@
 """Stream actual pilot, collection, training and simulation progress to the lab project."""
 import json
+import sys
 import time
 from pathlib import Path
 
@@ -48,7 +49,7 @@ def generation():
             time.sleep(25)
 
 
-def policy(n,rank):
+def policy(n,rank, training_only=False):
     folder = root/f"pi05_aug{n}_rank{rank}"
     while not (folder/"history.jsonl").exists():
         time.sleep(25)
@@ -66,6 +67,8 @@ def policy(n,rank):
                     step = row["step"]
                     run.log({"train/updates":step,"train/loss":row["loss"],"train/seconds":row["training_seconds"],
                              "train/peak_gib":row["peak_allocated_gib"]})
+            if training_only and step >= 2000:
+                return
             rows = sorted((load(p) for p in (folder/"episodes").glob("*.json")),key=lambda row:row["seed"])
             if len(rows) != previous:
                 run.log({"eval/completed":len(rows),**{f"eval/{k}":sum(r[k] for r in rows)
@@ -83,7 +86,10 @@ def policy(n,rank):
 
 
 if __name__ == "__main__":
-    generation()
-    for n in (200,1000):
-        for rank in (32,64):
-            policy(n,rank)
+    if sys.argv[1:] == ["early-200-r32"]:
+        policy(200, 32, training_only=True)
+    else:
+        generation()
+        for n in (200,1000):
+            for rank in (32,64):
+                policy(n,rank)
