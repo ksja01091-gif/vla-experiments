@@ -10,14 +10,14 @@ exec 8>>"$mirror/mirror.lock"
 flock -n 8 || exit 0
 cd "$mirror"
 cp "$here/track.py" .
-until rsync --timeout=40 -rt --delay-updates --include='/pilot_matched/' --include='/pilot_matched/*.json' --exclude='*' "$remote/" ./; do sleep 30; done
+until rsync --blocking-io --timeout=40 -rt --delay-updates --include='/pilot_matched/' --include='/pilot_matched/*.json' --exclude='*' "$remote/" ./; do sleep 30; done
 "$sdk" -u track.py generation >>wandb-live.log 2>&1 &
 generation=$!
 "$sdk" -u track.py policies >>wandb-policies.log 2>&1 &
 policies=$!
 trap 'kill "$generation" "$policies" 2>/dev/null || true' EXIT
 while kill -0 "$generation" 2>/dev/null || kill -0 "$policies" 2>/dev/null; do
-    rsync --timeout=90 -rt --delay-updates \
+    rsync --blocking-io --timeout=90 -rt --delay-updates \
         --include='/pilot_matched/' --include='/pilot_matched/*.json' \
         --include='/pilot_results.json' --include='/progress.json' --include='/dataset*.json' \
         --include='/comparison.json' --include='/paired_*.json' \

@@ -1,0 +1,13 @@
+{
+  "generated": 200,
+  "original": 10,
+  "rank": 32,
+  "grasp": 0,
+  "lift": 0,
+  "place": 0,
+  "n_eval": 50,
+  "training_seconds": 1090.31,
+  "peak_gib": 22.58,
+  "baseline_original10": 0,
+  "video_count": 50
+}

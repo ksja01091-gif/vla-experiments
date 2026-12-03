@@ -1,0 +1,302 @@
+{
+  "time_utc": "2026-12-03T06:54:02.671800+00:00",
+  "generation": {
+    "attempts": 1024,
+    "raw_success": 734,
+    "replay_verified": 417,
+    "admitted": 417,
+    "pilot_attempts": 100,
+    "pilot_success": 68,
+    "all_attempts": 1124,
+    "all_raw_success": 802
+  },
+  "models": {
+    "base": {
+      "status": "queued",
+      "generated": 0,
+      "source_training": 0,
+      "rank": 0,
+      "planned_updates": 0,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "original10_r32": {
+      "status": "complete",
+      "generated": 0,
+      "source_training": 10,
+      "rank": 32,
+      "planned_updates": 2000,
+      "completed_updates": 2000,
+      "full": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "grasp": 5,
+      "lift": 2,
+      "unseen": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      }
+    },
+    "original10_r64": {
+      "status": "complete",
+      "generated": 0,
+      "source_training": 10,
+      "rank": 64,
+      "planned_updates": 2000,
+      "completed_updates": 2000,
+      "full": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "grasp": 6,
+      "lift": 5,
+      "unseen": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      }
+    },
+    "aug200_r32": {
+      "status": "complete",
+      "generated": 200,
+      "source_training": 10,
+      "rank": 32,
+      "planned_updates": 2000,
+      "completed_updates": 2000,
+      "full": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 50,
+        "pct": 0.0
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 36,
+        "pct": 0.0
+      }
+    },
+    "aug200_r64": {
+      "status": "queued",
+      "generated": 200,
+      "source_training": 10,
+      "rank": 64,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug500_r32": {
+      "status": "queued",
+      "generated": 500,
+      "source_training": 10,
+      "rank": 32,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug500_r64": {
+      "status": "queued",
+      "generated": 500,
+      "source_training": 10,
+      "rank": 64,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug700_r32": {
+      "status": "queued",
+      "generated": 700,
+      "source_training": 10,
+      "rank": 32,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug700_r64": {
+      "status": "queued",
+      "generated": 700,
+      "source_training": 10,
+      "rank": 64,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug1000_r32": {
+      "status": "queued",
+      "generated": 1000,
+      "source_training": 10,
+      "rank": 32,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    },
+    "aug1000_r64": {
+      "status": "queued",
+      "generated": 1000,
+      "source_training": 10,
+      "rank": 64,
+      "planned_updates": 2000,
+      "completed_updates": null,
+      "full": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "grasp": 0,
+      "lift": 0,
+      "unseen": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      },
+      "no_close": {
+        "success": 0,
+        "evaluated": 0,
+        "pct": null
+      }
+    }
+  },
+  "pose_protocol": {
+    "evaluation_seeds": [
+      0,
+      49
+    ],
+    "base_pose_reference": "original10 (no weight updates)",
+    "distinct_xy_m": 1e-06,
+    "distinct_yaw_rad": 1e-06,
+    "near_xy_m": 0.01,
+    "near_yaw_deg": 5,
+    "scope": "within the existing reset distribution; no out-of-range claim"
+  }
+}

@@ -1,14 +1,1 @@
-{
-  "seed": 4,
-  "steps": 800,
-  "start_xyz": [
-    0.31160077374397055,
-    0.39714398721837585,
-    0.8279986783030041
-  ],
-  "grasped": false,
-  "lifted": false,
-  "placed": false,
-  "success": false,
-  "video": "videos/seed-04.mp4"
-}
+{"seed": 4, "steps": 800, "start_xyz": [0.31160077374397055, 0.39714398721837585, 0.8279986783030041], "grasped": false, "lifted": false, "placed": false, "success": false, "video": "videos/seed-04.mp4"}

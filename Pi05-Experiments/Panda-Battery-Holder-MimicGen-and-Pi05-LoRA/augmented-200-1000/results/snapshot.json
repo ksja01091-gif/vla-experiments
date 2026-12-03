@@ -1,9 +1,6 @@
 {
-  "time_kst": "2026-12-03T15:43:29+09:00",
-  "generated_verified": 411,
-  "generation_attempts": 1016,
   "eval_planned": 50,
-  "eval_completed": 24,
+  "eval_completed": 50,
   "eval_seeds": [
     0,
     1,
@@ -28,11 +25,49 @@
     20,
     21,
     22,
-    23
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
   ],
   "completed_outcomes": {
     "grasped": 0,
     "lifted": 0,
     "placed": 0
-  }
+  },
+  "time_utc": "2026-12-03T06:54:02.671800+00:00",
+  "verified_generation_as_of_report": {
+    "attempts": 1024,
+    "raw_success": 734,
+    "replay_verified": 417,
+    "admitted": 417,
+    "pilot_attempts": 100,
+    "pilot_success": 68,
+    "all_attempts": 1124,
+    "all_raw_success": 802
+  },
+  "collection_archive_kst": "2026-12-03T15:43:29+09:00"
 }
