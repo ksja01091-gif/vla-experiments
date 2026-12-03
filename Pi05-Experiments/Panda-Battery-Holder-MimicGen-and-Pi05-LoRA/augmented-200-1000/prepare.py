@@ -73,10 +73,13 @@ def setup(n, rank):
     out = ROOT/f"pi05_aug{n}_rank{rank}"
     out.mkdir(exist_ok=True)
     dataset = ROOT/f"training_data_{n}"
-    for path in [base/"base",base/"deps",base/"pi05_10_eval.py", *dataset.glob("*.npy"),dataset/"train_stats.json"]:
+    for path in [base/"base",base/"deps", *dataset.glob("*.npy"),dataset/"train_stats.json"]:
         target = out/path.name
         if not target.exists():
             target.symlink_to(path.resolve(strict=True))
+    evaluator = out/"pi05_10_eval.py"
+    if not evaluator.exists():
+        evaluator.symlink_to((ROOT/"eval_pi05_stages.py").resolve(strict=True))
     code = (base/"pi05_10_policy.py").read_text()
     # Map the full-frame ids to their losslessly cached images while retaining exact sampling.
     old = 'batch = self.observed([arrays[k][idx] for k in ("external", "wrist")], arrays["state"][idx])'

@@ -1,0 +1,20 @@
+[
+  {
+    "source": 0,
+    "seed": 41002,
+    "stage": "success",
+    "min_pad_surface_distance_m": 0.0048408862830222376,
+    "approached_within_2cm": true,
+    "ever_above_goal_while_held": true,
+    "lost_grasp_and_fell_outside": false
+  },
+  {
+    "source": 1,
+    "seed": 41004,
+    "stage": "success",
+    "min_pad_surface_distance_m": 0.003524208167350571,
+    "approached_within_2cm": true,
+    "ever_above_goal_while_held": true,
+    "lost_grasp_and_fell_outside": false
+  }
+]
