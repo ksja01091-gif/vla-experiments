@@ -1,0 +1,14 @@
+{
+  "n": 50,
+  "successes": {
+    "same": 34,
+    "reselect": 34
+  },
+  "exclusive": {
+    "same": 1,
+    "reselect": 1
+  },
+  "successful_distinct_sources": 33,
+  "median_paired_path_difference_cm": 4.629087895429481,
+  "selected": "mixed"
+}

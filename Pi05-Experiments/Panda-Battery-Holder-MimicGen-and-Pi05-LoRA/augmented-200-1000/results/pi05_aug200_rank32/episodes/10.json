@@ -1,0 +1,14 @@
+{
+  "seed": 10,
+  "steps": 800,
+  "start_xyz": [
+    0.1421533062749023,
+    0.35508817153247024,
+    0.8279986783030041
+  ],
+  "grasped": false,
+  "lifted": false,
+  "placed": false,
+  "success": false,
+  "video": "videos/seed-10.mp4"
+}
