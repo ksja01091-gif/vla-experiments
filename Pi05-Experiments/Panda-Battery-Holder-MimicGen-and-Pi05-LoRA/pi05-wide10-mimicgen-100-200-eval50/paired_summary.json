@@ -1,0 +1,35 @@
+{
+  "metrics": {
+    "original10": {
+      "grasped": 1,
+      "lifted": 1,
+      "placed": 0
+    },
+    "aug100": {
+      "grasped": 4,
+      "lifted": 1,
+      "placed": 0
+    },
+    "aug200": {
+      "grasped": 7,
+      "lifted": 5,
+      "placed": 0
+    }
+  },
+  "stages": {
+    "100": {
+      "grasp_failure": 18,
+      "approach_failure": 28,
+      "transport_drop": 1,
+      "lift_failure": 3
+    },
+    "200": {
+      "transport_drop": 4,
+      "approach_failure": 23,
+      "grasp_failure": 20,
+      "transport_incomplete": 1,
+      "lift_failure": 2
+    }
+  },
+  "paired_seeds": 50
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "generated": 100,
+    "original": 10,
+    "rank": 32,
+    "grasp": 4,
+    "lift": 1,
+    "place": 0,
+    "n_eval": 50,
+    "training_seconds": 1091.7,
+    "peak_gib": 22.58,
+    "baseline_original10": 0,
+    "video_count": 50
+  },
+  {
+    "generated": 200,
+    "original": 10,
+    "rank": 32,
+    "grasp": 7,
+    "lift": 5,
+    "place": 0,
+    "n_eval": 50,
+    "training_seconds": 1091.28,
+    "peak_gib": 22.58,
+    "baseline_original10": 0,
+    "video_count": 50
+  }
+]
