@@ -1,0 +1,557 @@
+{
+  "task": "pick_place_battery_holder_two_tables",
+  "robot": "Panda",
+  "provenance": "scripted",
+  "human_teleoperated": false,
+  "objects_per_episode": 1,
+  "control_hz": 20,
+  "placement": "explicit XY and yaw per seed, see run_wide10.configure; seed alone does not reproduce this reset",
+  "total_steps": 6049,
+  "episodes": [
+    {
+      "seed": 862500,
+      "steps": 645,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.08481895427616232,
+        0.305750861758368,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25219699125196116,
+        -0.3542733325349486,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.08676044375797244,
+        0.3132877771982744,
+        0.8327042483270998
+      ],
+      "before_closing_target_m": [
+        0.08606642442106888,
+        0.31161974736277087,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "corner-xmin-ymin",
+      "yaw_deg": 78,
+      "xy_offset_m": [
+        -0.15518104572383767,
+        -0.048249138241631954
+      ],
+      "minimum_table_edge_clearance_m": 0.01203608522949045,
+      "route": {
+        "offset_xy_m": [
+          -0.04,
+          0.024
+        ],
+        "clearance_m": 0.16,
+        "speed": 0.38,
+        "approach_steps": 145,
+        "staging_xyz_m": [
+          0.38,
+          0.27,
+          1.015
+        ]
+      },
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "first_close_step_zero_based": 221,
+      "alternate_attempt": 1,
+      "inset_scale": 0.98,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862501,
+      "steps": 602,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.3871471172821505,
+        0.3065642203995673,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2591431169654127,
+        -0.39395538611647735,
+        0.8279989879375578
+      ],
+      "before_closing_pad_m": [
+        0.386308754062052,
+        0.2968287183915723,
+        0.8327154649710276
+      ],
+      "before_closing_target_m": [
+        0.3804041986006641,
+        0.2898749110173652,
+        0.8290000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "corner-xmax-ymin",
+      "yaw_deg": 68,
+      "xy_offset_m": [
+        0.14714711728215052,
+        -0.04743577960043269
+      ],
+      "minimum_table_edge_clearance_m": 0.010976490816684698,
+      "route": {
+        "offset_xy_m": [
+          0.04,
+          -0.04
+        ],
+        "clearance_m": 0.11,
+        "speed": 0.48,
+        "approach_steps": 120
+      },
+      "pad_height_m": 0.009,
+      "grasp_offset_m": -0.018,
+      "first_close_step_zero_based": 193,
+      "attempts": 1,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862502,
+      "steps": 633,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.0787497760410302,
+        0.40406605060548306,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2512334350207368,
+        -0.3532875738016394,
+        0.8279989879375578
+      ],
+      "before_closing_pad_m": [
+        0.07769922661864233,
+        0.4111039855061885,
+        0.8327704585112603
+      ],
+      "before_closing_target_m": [
+        0.07948099210146109,
+        0.410021327515331,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "corner-xmin-ymax",
+      "yaw_deg": 83,
+      "xy_offset_m": [
+        -0.1612502239589698,
+        0.05006605060548311
+      ],
+      "minimum_table_edge_clearance_m": 0.012150414748984484,
+      "route": {
+        "offset_xy_m": [
+          -0.024,
+          -0.032
+        ],
+        "clearance_m": 0.16,
+        "speed": 0.32,
+        "approach_steps": 145,
+        "staging_xyz_m": [
+          0.38,
+          0.27,
+          1.015
+        ]
+      },
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "first_close_step_zero_based": 201,
+      "alternate_attempt": 1,
+      "inset_scale": 0.98,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862503,
+      "steps": 598,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.4058211899923797,
+        0.4055334737256329,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.28891127803571554,
+        -0.4466220595544146,
+        0.8279989302071148
+      ],
+      "before_closing_pad_m": [
+        0.4066423142947496,
+        0.4034127375238339,
+        0.8327806126066464
+      ],
+      "before_closing_target_m": [
+        0.40519401921277376,
+        0.39956634235342325,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "corner-xmax-ymax",
+      "yaw_deg": -96,
+      "xy_offset_m": [
+        0.16582118999237971,
+        0.051533473725632946
+      ],
+      "minimum_table_edge_clearance_m": 0.011147228071901376,
+      "route": {
+        "offset_xy_m": [
+          0.05,
+          0.02
+        ],
+        "clearance_m": 0.13,
+        "speed": 0.46,
+        "approach_steps": 105
+      },
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "first_close_step_zero_based": 190,
+      "attempts": 4,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862504,
+      "steps": 598,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.06805,
+        0.354,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2506294650279098,
+        -0.35518005403578434,
+        0.8279989879375614
+      ],
+      "before_closing_pad_m": [
+        0.06928667044590106,
+        0.3779704190814793,
+        0.8327937766141436
+      ],
+      "before_closing_target_m": [
+        0.06805,
+        0.378,
+        0.8320000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "edge-xmin",
+      "yaw_deg": 90,
+      "xy_offset_m": [
+        -0.17195,
+        0.0
+      ],
+      "minimum_table_edge_clearance_m": 0.01805000000000001,
+      "route": {
+        "offset_xy_m": [
+          0.0,
+          0.06
+        ],
+        "clearance_m": 0.18,
+        "speed": 0.33,
+        "approach_steps": 120
+      },
+      "pad_height_m": 0.012,
+      "grasp_offset_m": 0.024,
+      "first_close_step_zero_based": 192,
+      "attempts": 1,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862505,
+      "steps": 527,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.362754114928605,
+        0.35724271812500175,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2409890340114136,
+        -0.35590218021499337,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.34508806473938564,
+        0.35518308090090384,
+        0.8326985680015195
+      ],
+      "before_closing_target_m": [
+        0.34545140440171523,
+        0.3522812457202958,
+        0.8290000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "edge-xmax",
+      "yaw_deg": 16,
+      "xy_offset_m": [
+        0.12275411492860498,
+        0.0032427181250017437
+      ],
+      "minimum_table_edge_clearance_m": 0.01546074289097922,
+      "route": {
+        "offset_xy_m": [
+          -0.05,
+          0.0
+        ],
+        "clearance_m": 0.1,
+        "speed": 0.49,
+        "approach_steps": 135
+      },
+      "pad_height_m": 0.009,
+      "grasp_offset_m": -0.018,
+      "first_close_step_zero_based": 186,
+      "attempts": 3,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862506,
+      "steps": 702,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.23079248972687716,
+        0.30724925665950936,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.25887542626446336,
+        -0.4120319069249193,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.22731936467646427,
+        0.30390800924037203,
+        0.8327369023398838
+      ],
+      "before_closing_target_m": [
+        0.2288390808001342,
+        0.30157614520591347,
+        0.8300000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "edge-ymin",
+      "yaw_deg": -109,
+      "xy_offset_m": [
+        -0.00920751027312282,
+        -0.04675074334049062
+      ],
+      "minimum_table_edge_clearance_m": 0.011941798475507068,
+      "route": {
+        "offset_xy_m": [
+          0.016,
+          0.04
+        ],
+        "clearance_m": 0.15,
+        "speed": 0.36,
+        "approach_steps": 145,
+        "staging_xyz_m": [
+          0.38,
+          0.27,
+          1.015
+        ]
+      },
+      "pad_height_m": 0.01,
+      "grasp_offset_m": 0.006,
+      "first_close_step_zero_based": 282,
+      "alternate_attempt": 1,
+      "inset_scale": 0.98,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862507,
+      "steps": 567,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.24542999999999998,
+        0.40871999999999997,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.3043846972501461,
+        -0.43305104611600137,
+        0.8279989872493363
+      ],
+      "before_closing_pad_m": [
+        0.2469031946021505,
+        0.3959358275459538,
+        0.8327605990519136
+      ],
+      "before_closing_target_m": [
+        0.24542999999999998,
+        0.39471999999999996,
+        0.8310000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "edge-ymax",
+      "yaw_deg": -90,
+      "xy_offset_m": [
+        0.00543,
+        0.054719999999999984
+      ],
+      "minimum_table_edge_clearance_m": 0.011280000000000005,
+      "route": {
+        "offset_xy_m": [
+          -0.03,
+          -0.04
+        ],
+        "clearance_m": 0.12,
+        "speed": 0.47,
+        "approach_steps": 120
+      },
+      "pad_height_m": 0.011,
+      "grasp_offset_m": 0.014,
+      "first_close_step_zero_based": 156,
+      "attempts": 8,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862508,
+      "steps": 601,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.2047258006297722,
+        0.34492468428555273,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.2399457829182082,
+        -0.3532088345877396,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.22311052523284103,
+        0.36407955812570536,
+        0.8330661753194479
+      ],
+      "before_closing_target_m": [
+        0.21590669777043428,
+        0.3533500946096814,
+        0.8310000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "central-A",
+      "yaw_deg": 37,
+      "xy_offset_m": [
+        -0.0352741993702278,
+        -0.00907531571444723
+      ],
+      "minimum_table_edge_clearance_m": 0.0604267890485343,
+      "route": {
+        "offset_xy_m": [
+          0.05,
+          -0.01
+        ],
+        "clearance_m": 0.17,
+        "speed": 0.34,
+        "approach_steps": 135
+      },
+      "pad_height_m": 0.011,
+      "grasp_offset_m": 0.014,
+      "first_close_step_zero_based": 214,
+      "attempts": 1,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    },
+    {
+      "seed": 862509,
+      "steps": 576,
+      "grasped_and_lifted": true,
+      "placed": true,
+      "object_start_m": [
+        0.27787149134703915,
+        0.36426187087462003,
+        0.8279986783030041
+      ],
+      "object_end_m": [
+        0.28712674122791976,
+        -0.36255990800299764,
+        0.8279989879375577
+      ],
+      "before_closing_pad_m": [
+        0.305843974224109,
+        0.349174906596077,
+        0.8343004124116751
+      ],
+      "before_closing_target_m": [
+        0.29432947841122836,
+        0.3416093950321215,
+        0.8290000000000001
+      ],
+      "after_closing_held": true,
+      "after_lifting_held": true,
+      "slot": "central-B",
+      "yaw_deg": 126,
+      "xy_offset_m": [
+        0.037871491347039134,
+        0.010261870874620042
+      ],
+      "minimum_table_edge_clearance_m": 0.05004748349848017,
+      "route": {
+        "offset_xy_m": [
+          -0.02,
+          0.04
+        ],
+        "clearance_m": 0.11,
+        "speed": 0.45,
+        "approach_steps": 105
+      },
+      "pad_height_m": 0.009,
+      "grasp_offset_m": -0.028,
+      "first_close_step_zero_based": 217,
+      "attempts": 3,
+      "inset_scale": 1.0,
+      "replay_lift": true,
+      "replay_place": true,
+      "max_abs_state_diff": 0.0,
+      "control_hz": 20
+    }
+  ]
+}
