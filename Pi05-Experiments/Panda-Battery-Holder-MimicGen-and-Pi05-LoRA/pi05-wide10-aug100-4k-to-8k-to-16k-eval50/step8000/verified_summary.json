@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "2000": {
+      "grasped": 4,
+      "lifted": 1,
+      "placed": 0,
+      "training_seconds": 1091.7
+    },
+    "4000": {
+      "grasped": 6,
+      "lifted": 5,
+      "placed": 1,
+      "training_seconds": 2181.2
+    },
+    "8000": {
+      "grasped": 10,
+      "lifted": 7,
+      "placed": 0,
+      "training_seconds": 4360.8
+    }
+  },
+  "episodes": 50,
+  "videos": 50,
+  "paired_initial_poses": 50
+}
