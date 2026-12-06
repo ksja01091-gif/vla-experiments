@@ -27,11 +27,11 @@ UR5e 로봇팔 + Robotiq 집게의 MuJoCo 장면
 | 카메라 | 시뮬레이터 안의 모습을 256×256 RGB 사진으로 저장 |
 | π0.5 | 나중에 시범을 보고 동작을 배우는 모델. 이 단계에서 시범을 만든 주체는 아님 |
 
-장면을 구성하는 코드는 [`ur5e_auto_grasp.py`](ur5e_scripted_demos/ur5e_auto_grasp.py)의 `make_scene()`이다. UR5e와 집게 모델을 불러와 연결하고 블록을 추가한다. 블록 위치를 바꿔 여러 판을 만들 수 있게 했다.
+장면을 구성하는 코드는 [`ur5e_auto_grasp.py`](demonstrations/ur5e_auto_grasp.py)의 `make_scene()`이다. UR5e와 집게 모델을 불러와 연결하고 블록을 추가한다. 블록 위치를 바꿔 여러 판을 만들 수 있게 했다.
 
 ## 2. 정답 시범은 어떻게 움직였나
 
-[`collect_ur5e_demos.py`](ur5e_scripted_demos/collect_ur5e_demos.py)의 `run_episode()`가 블록 한 위치에 대한 시범 **한 판(episode)**을 실행한다. 순서는 다음과 같다.
+[`collect_ur5e_demos.py`](demonstrations/collect_ur5e_demos.py)의 `run_episode()`가 블록 한 위치에 대한 시범 **한 판(episode)**을 실행한다. 순서는 다음과 같다.
 
 | 순서 | 단계 이름 | 로봇 동작 | 집게 명령 |
 | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ episode_000/
 
 ## 5. 저장한 자료를 어떻게 확인했나
 
-[`verify_ur5e_demos.py`](ur5e_scripted_demos/verify_ur5e_demos.py)는 40개 폴더와 3,600개 짝이 있는지, 각 사진을 읽을 수 있는지, 행동 숫자가 유한한지, 집게 목표가 `0` 또는 `255`인지 확인한다. 결과는 [`verification_40_demos.json`](ur5e_scripted_demos/verification_40_demos.json)에 `40 episodes`, `3,600 pairs`, `problems: []`로 남아 있다.
+[`verify_ur5e_demos.py`](demonstrations/verify_ur5e_demos.py)는 40개 폴더와 3,600개 짝이 있는지, 각 사진을 읽을 수 있는지, 행동 숫자가 유한한지, 집게 목표가 `0` 또는 `255`인지 확인한다. 결과는 [`verification_40_demos.json`](demonstrations/verification_40_demos.json)에 `40 episodes`, `3,600 pairs`, `problems: []`로 남아 있다.
 
 `summary.json`에서 집기·들기 성공은 블록이 처음보다 **5cm 이상 올라가서 hold 단계에도 유지되는지**로 판정한다. 저장 기록상 이 조건은 40판 모두 만족했다. 이 판정은 블록을 *들기*까지이고, 다른 위치에 *놓기*까지를 확인한 것은 아니다.
 
@@ -99,8 +99,8 @@ LeRobot은 이 자료를 읽고 모델 학습에 연결하는 **소프트웨어 
 ## 어디부터 읽으면 되나
 
 1. 이 문서의 **2~4절**: 로봇 한 판과 사진·행동 짝의 뜻을 이해한다.
-2. [`ur5e_auto_grasp.py`](ur5e_scripted_demos/ur5e_auto_grasp.py)의 `make_scene()`과 `solve_pose()`: 장면과 목표 관절 계산을 본다.
-3. [`collect_ur5e_demos.py`](ur5e_scripted_demos/collect_ur5e_demos.py)의 `STAGES`와 `run_episode()`: 다섯 동작과 기록 반복을 본다.
-4. [`verify_ur5e_demos.py`](ur5e_scripted_demos/verify_ur5e_demos.py)의 `main()`: 저장한 사진·행동 쌍을 어떻게 검사했는지 본다.
+2. [`ur5e_auto_grasp.py`](demonstrations/ur5e_auto_grasp.py)의 `make_scene()`과 `solve_pose()`: 장면과 목표 관절 계산을 본다.
+3. [`collect_ur5e_demos.py`](demonstrations/collect_ur5e_demos.py)의 `STAGES`와 `run_episode()`: 다섯 동작과 기록 반복을 본다.
+4. [`verify_ur5e_demos.py`](demonstrations/verify_ur5e_demos.py)의 `main()`: 저장한 사진·행동 쌍을 어떻게 검사했는지 본다.
 
 원본 40판의 사진·CSV는 로컬 `C:\Users\User\Documents\Codex\2026-10-30\new-chat\ur5e_demos_40_parallel_20261119`에 있으며 **Git에는 포함되지 않았다**. π0.5 학습용 상태 재생·변환 코드는 같은 `new-chat` 폴더에 있다. 이 문서는 **학습 전 자료 준비 과정**을 설명하며, 학습 손실·체크포인트·로봇 성공률은 다루지 않는다.

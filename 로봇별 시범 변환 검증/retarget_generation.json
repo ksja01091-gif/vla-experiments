@@ -1,0 +1,49 @@
+{
+  "task": "Stack_D0",
+  "source_episode": "Panda demo_0",
+  "generation_seed": 7,
+  "gripper": "Robotiq85Gripper",
+  "action_noise": 0,
+  "camera_names": [],
+  "robosuite": "1.4.1",
+  "mujoco": "2.3.7",
+  "mimicgen_commit": "c0fbff22ba40060f05a917a80817f3f5c20731e7",
+  "results": [
+    {
+      "robot": "UR5e",
+      "successes": 5,
+      "attempts": 5,
+      "trial_success": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "robot": "IIWA",
+      "successes": 5,
+      "attempts": 5,
+      "trial_success": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "robot": "Kinova3",
+      "successes": 4,
+      "attempts": 5,
+      "trial_success": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

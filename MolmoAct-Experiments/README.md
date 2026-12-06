@@ -11,3 +11,5 @@
 - `RESULTS.md`는 읽기 쉬운 결과표이고, `summary.json`이나 `results_summary.json`은 평가 수치를 저장합니다.
 - `conversion_verified.json`은 데이터 변환을 확인한 기록입니다.
 - `videos/`와 `media/`에는 시뮬레이션 영상이 있습니다.
+
+[모델별 실험 목차](../README.md)

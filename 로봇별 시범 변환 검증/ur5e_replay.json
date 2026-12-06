@@ -1,0 +1,216 @@
+{
+  "source": "MimicGen core/stack_d0.hdf5 Panda demo_0",
+  "target": "UR5e + Robotiq85Gripper, Stack_D0",
+  "generation_seed": 7,
+  "attempts": 5,
+  "generated_successes": 5,
+  "action_noise": 0,
+  "modality": "low-dimensional observations; no cameras",
+  "replay": [
+    {
+      "episode": "demo_0",
+      "panda_direct": {
+        "initial_hash": "91f70c72b94f69dbe3bfd4d8b204fc227bafbc7785fe7b5943c187bb30e716ae",
+        "cube_positions": [
+          [
+            -0.020418449698390566,
+            -0.0036158152237458496,
+            0.8300000000000001
+          ],
+          [
+            0.0540668790894817,
+            0.04298360104312149,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": false,
+        "first_success": null,
+        "final_success": false,
+        "steps": 102
+      },
+      "retargeted": {
+        "initial_hash": "91f70c72b94f69dbe3bfd4d8b204fc227bafbc7785fe7b5943c187bb30e716ae",
+        "cube_positions": [
+          [
+            -0.020418449698390566,
+            -0.0036158152237458496,
+            0.8300000000000001
+          ],
+          [
+            0.0540668790894817,
+            0.04298360104312149,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": true,
+        "first_success": 110,
+        "final_success": true,
+        "steps": 113
+      }
+    },
+    {
+      "episode": "demo_1",
+      "panda_direct": {
+        "initial_hash": "32daf5ff980ac8eb2bce93eeefcecd7be05aa4bd1c364f8bed095a0a87e1b73c",
+        "cube_positions": [
+          [
+            0.013903110565315568,
+            -0.021058113294173106,
+            0.8300000000000001
+          ],
+          [
+            0.019524102633569906,
+            0.04531498980293898,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": false,
+        "first_success": null,
+        "final_success": false,
+        "steps": 102
+      },
+      "retargeted": {
+        "initial_hash": "32daf5ff980ac8eb2bce93eeefcecd7be05aa4bd1c364f8bed095a0a87e1b73c",
+        "cube_positions": [
+          [
+            0.013903110565315568,
+            -0.021058113294173106,
+            0.8300000000000001
+          ],
+          [
+            0.019524102633569906,
+            0.04531498980293898,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": true,
+        "first_success": 110,
+        "final_success": true,
+        "steps": 113
+      }
+    },
+    {
+      "episode": "demo_2",
+      "panda_direct": {
+        "initial_hash": "2ba851af63586a6286199b7ede2a5f432cb66f0b51aab347db028a298ab57c46",
+        "cube_positions": [
+          [
+            0.06433373037753341,
+            0.012813715280584559,
+            0.8300000000000001
+          ],
+          [
+            -0.03313772393223816,
+            0.025968517678177164,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": false,
+        "first_success": null,
+        "final_success": false,
+        "steps": 102
+      },
+      "retargeted": {
+        "initial_hash": "2ba851af63586a6286199b7ede2a5f432cb66f0b51aab347db028a298ab57c46",
+        "cube_positions": [
+          [
+            0.06433373037753341,
+            0.012813715280584559,
+            0.8300000000000001
+          ],
+          [
+            -0.03313772393223816,
+            0.025968517678177164,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": true,
+        "first_success": 110,
+        "final_success": true,
+        "steps": 113
+      }
+    },
+    {
+      "episode": "demo_3",
+      "panda_direct": {
+        "initial_hash": "97f0124bf76acb616deb7ff6018d08d7673f639e2dc253be80644ebe6ee71fab",
+        "cube_positions": [
+          [
+            0.03209352176145179,
+            0.07459542457474018,
+            0.8300000000000001
+          ],
+          [
+            -0.07039153771647082,
+            0.047182171527563724,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": false,
+        "first_success": null,
+        "final_success": false,
+        "steps": 102
+      },
+      "retargeted": {
+        "initial_hash": "97f0124bf76acb616deb7ff6018d08d7673f639e2dc253be80644ebe6ee71fab",
+        "cube_positions": [
+          [
+            0.03209352176145179,
+            0.07459542457474018,
+            0.8300000000000001
+          ],
+          [
+            -0.07039153771647082,
+            0.047182171527563724,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": true,
+        "first_success": 110,
+        "final_success": true,
+        "steps": 113
+      }
+    },
+    {
+      "episode": "demo_4",
+      "panda_direct": {
+        "initial_hash": "e4a8b8a0ac24d1582ca408d2e961842f451d09b5ed0b0d6f6aa7b5940b5c36d7",
+        "cube_positions": [
+          [
+            0.05296460292301301,
+            0.05029399131557459,
+            0.8300000000000001
+          ],
+          [
+            -0.05065918706393484,
+            0.04682284087901935,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": false,
+        "first_success": null,
+        "final_success": false,
+        "steps": 102
+      },
+      "retargeted": {
+        "initial_hash": "e4a8b8a0ac24d1582ca408d2e961842f451d09b5ed0b0d6f6aa7b5940b5c36d7",
+        "cube_positions": [
+          [
+            0.05296460292301301,
+            0.05029399131557459,
+            0.8300000000000001
+          ],
+          [
+            -0.05065918706393484,
+            0.04682284087901935,
+            0.8350000000000001
+          ]
+        ],
+        "grasped": true,
+        "first_success": 110,
+        "final_success": true,
+        "steps": 113
+      }
+    }
+  ]
+}

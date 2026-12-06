@@ -1,4 +1,4 @@
-# OpenVLA + LeRobot + LIBERO experiments
+# OpenVLA-7B · LeRobot·LIBERO 그릇 옮기기 · 학습·평가·경량화 기록
 
 This directory preserves the **earlier OpenVLA-7B experiments** from the remote HPC folder `/home/jovyan/projects/lerobot-openvla`. It is separate from the newer π0.5 UR5e and Panda work at the root of this repository.
 

@@ -1,4 +1,4 @@
-# π0.5 UR5e experiment
+# π0.5 · UR5e 블록 들어 올리기 · 시범 40판 학습, 시작 위치 90곳 평가
 
 This folder contains the Colab notebook, training diagnostics, the first rollout, and the later 90-position MuJoCo evaluation. It is a record of the completed experiment, not a ready-to-run package for a fresh Colab runtime: the notebook refers to data and model files in `/content` and the research lab Google Drive.
 
