@@ -8,7 +8,7 @@ if ($Stage -eq 'results') {
         & ssh @sshOptions $HpcHost "test -s $Remote/verified_summary.json"
         if ($LASTEXITCODE -ne 0) { Start-Sleep -Seconds 30; continue }
         $members = 'prepared.json training.json results.json paired50.csv verified_summary.json history.jsonl train_stats.json run.log episodes diagnostics videos adapter.pt pi05_10_policy.py pi05_10_eval.py failure_stages.py'
-        $line = & ssh @sshOptions $HpcHost "cd $Remote && tar -czf export.tar.gz $members && sha256sum export.tar.gz"
+        $line = & ssh @sshOptions $HpcHost "cd $Remote && tar -hczf export.tar.gz $members && sha256sum export.tar.gz"
         if ($LASTEXITCODE -ne 0) { throw 'Remote archive failed' }
         $hash = ($line -split ' ')[0]
         if ($hash -notmatch '^[0-9a-f]{64}$') { throw 'Invalid checksum' }

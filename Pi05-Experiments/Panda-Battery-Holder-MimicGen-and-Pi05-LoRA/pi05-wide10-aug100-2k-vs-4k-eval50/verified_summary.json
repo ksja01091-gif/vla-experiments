@@ -1,0 +1,55 @@
+{
+  "n_eval": 50,
+  "videos": 50,
+  "stage_counts": {
+    "approach_failure": 31,
+    "grasp_failure": 13,
+    "transport_drop": 2,
+    "lift_failure": 1,
+    "success": 1,
+    "placement_failure": 2
+  },
+  "cumulative_training_seconds": 2181.2,
+  "additional_training_seconds": 1089.5,
+  "peak_gpu_gib_continuation": 22.58,
+  "metrics": {
+    "grasped": {
+      "step2000": 4,
+      "step4000": 6,
+      "gained": [
+        7,
+        19,
+        27,
+        30,
+        44
+      ],
+      "lost": [
+        20,
+        23,
+        46
+      ]
+    },
+    "lifted": {
+      "step2000": 1,
+      "step4000": 5,
+      "gained": [
+        7,
+        27,
+        30,
+        41,
+        44
+      ],
+      "lost": [
+        20
+      ]
+    },
+    "placed": {
+      "step2000": 0,
+      "step4000": 1,
+      "gained": [
+        27
+      ],
+      "lost": []
+    }
+  }
+}

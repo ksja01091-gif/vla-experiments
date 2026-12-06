@@ -15,3 +15,12 @@
 [2,000회 기준 실험](../pi05-wide10-mimicgen-100-200-eval50/pi05_aug100_rank32/) · [4,000회 팀 W&B](https://forge.coreweave.com/wandb/gist-infonet/xenoarm-proposal/runs/panda-holder-wide10-aug100-r32-4k-20261206)
 
 HPC에서 `bash run.sh`로 실행한다. `prepare_resume.py`가 데이터를 연결하고, `compare_steps.py`가 각 시드의 홀더 시작 좌표·방향과 동영상 프레임 수를 검증해 `paired50.csv`와 `verified_summary.json`을 만든다.
+
+## 동일한 50개 배치 평가 결과
+
+| 학습 업데이트 | 집기 | 들기 | 반대편에 놓기 |
+|---|---:|---:|---:|
+| 2000 | 4/50 | 1/50 | 0/50 |
+| 4000 | 6/50 | 5/50 | 1/50 |
+
+[시드별 비교표](paired50.csv) · [외부·손목 영상 50개](videos/) · [집계 JSON](verified_summary.json)
