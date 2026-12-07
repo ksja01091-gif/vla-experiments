@@ -1,5 +1,7 @@
 # Panda 배터리 홀더 옮기기 · MimicGen 시범 증강과 π0.5 LoRA 비교
 
+[재파지 포함 원본 20판과 MimicGen 증강 코드](panda-holder-20-source-regrasp-mimicgen-100/) · [8천 스텝 운반 실패 3판 분석 코드](pi05-wide10-aug100-50k-eval50/step8000-three-grasp-drops/)
+
 [현재 학습량 비교 · 2천·4천·8천·5만 스텝](pi05-wide10-aug100-50k-eval50/) · [π0.5 전체 실험](../README.md)
 
 Panda가 테이블 위의 배터리 홀더 하나를 집어 반대편 테이블에 내려놓는 과제다. 알고 싶은 것은 **같은 원본 시범 10판으로 시작했을 때 MimicGen 시범을 추가하면 π0.5가 처음 보는 배치에서 더 잘 옮기는가**이다.
