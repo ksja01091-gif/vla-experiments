@@ -1,1 +1,2 @@
 standard 500 10000 TRAIN
+standard 500 10000 EVAL 50

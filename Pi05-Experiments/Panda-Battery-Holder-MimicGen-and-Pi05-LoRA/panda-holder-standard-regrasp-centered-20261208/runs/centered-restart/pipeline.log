@@ -28,3 +28,9 @@ source replay verified: 2/10, seed=862501
 source 862502: height=16.0 mm, offset=6.0 mm, placed=True, center error=0.19 mm, xyz=[0.04, -0.19, -0.02]
 source replay verified: 3/10, seed=862502
 source 862503: height=16.0 mm, offset=6.0 mm, placed=True, center error=0.16 mm, xyz=[0.11, -0.12, -0.01]
+source replay verified: 4/10, seed=862503
+source 862504: height=18.0 mm, offset=24.0 mm, placed=False, center error=0.29 mm, xyz=[0.09, -0.27, -0.07]
+source 862504: height=24.0 mm, offset=24.0 mm, placed=False, center error=0.28 mm, xyz=[0.1, -0.25, -0.08]
+source 862504: height=12.0 mm, offset=24.0 mm, placed=True, center error=1.47 mm, xyz=[1.24, -0.03, 0.79]
+source replay verified: 5/10, seed=862504
+source 862505: height=15.0 mm, offset=-18.0 mm, placed=False, center error=35.60 mm, xyz=[35.57, -1.53, -0.04]

@@ -1,0 +1,43 @@
+{
+  "seed": 862504,
+  "steps": 598,
+  "grasped_and_lifted": true,
+  "placed": true,
+  "object_start_m": [
+    0.06805,
+    0.354,
+    0.8279986783030041
+  ],
+  "object_end_m": [
+    0.2506294650279098,
+    -0.35518005403578434,
+    0.8279989879375614
+  ],
+  "before_closing_pad_m": [
+    0.06928667044590106,
+    0.3779704190814793,
+    0.8327937766141436
+  ],
+  "before_closing_target_m": [
+    0.06805,
+    0.378,
+    0.8320000000000001
+  ],
+  "after_closing_held": true,
+  "after_lifting_held": true,
+  "midpoint_error_m": 0.0014697993521793195,
+  "alignment_gain": 0.65,
+  "pad_height_m": 0.012,
+  "grasp_offset_m": 0.024,
+  "alignment_method": "cumulative midpoint feedback",
+  "replay_lift": true,
+  "replay_place": true,
+  "max_abs_state_diff": 0.0,
+  "control_hz": 20,
+  "yaw_deg": 90,
+  "xy_offset_m": [
+    -0.17195,
+    0.0
+  ],
+  "slot": "edge-xmin"
+}
