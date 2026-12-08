@@ -3,6 +3,7 @@ standard,10,100,10000,50,False,runs/original-matrix/standard/aug100/step10000/ve
 standard,10,100,50000,50,True,runs/original-matrix/standard/aug100/step50000/verified.json,13,10,5
 standard,10,300,10000,50,False,runs/original-matrix/standard/aug300/step10000/verified.json,6,5,0
 standard,10,300,50000,50,False,runs/original-matrix/standard/aug300/step50000/verified.json,6,3,0
+standard,10,500,10000,50,False,runs/original-matrix/standard/aug500/step10000/verified.json,14,7,2
 regrasp,20,100,2000,50,False,runs/original-matrix/regrasp/aug100/step2000/verified.json,6,2,0
 regrasp,20,100,4000,50,False,runs/original-matrix/regrasp/aug100/step4000/verified.json,5,4,1
 regrasp,20,100,8000,50,False,runs/original-matrix/regrasp/aug100/step8000/verified.json,6,1,0

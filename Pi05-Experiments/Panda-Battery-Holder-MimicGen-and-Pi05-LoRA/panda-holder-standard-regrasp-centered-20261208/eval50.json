@@ -48,6 +48,18 @@
     "placed": 0
   },
   {
+    "group": "standard",
+    "original": 10,
+    "augmented": 500,
+    "steps": 10000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/standard/aug500/step10000/verified.json",
+    "grasped": 14,
+    "lifted": 7,
+    "placed": 2
+  },
+  {
     "group": "regrasp",
     "original": 20,
     "augmented": 100,
