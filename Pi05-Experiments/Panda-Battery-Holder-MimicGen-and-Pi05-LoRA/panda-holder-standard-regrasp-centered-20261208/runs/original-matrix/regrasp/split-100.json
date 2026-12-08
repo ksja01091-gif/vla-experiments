@@ -1,0 +1,962 @@
+[
+  {
+    "seed": 862500,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862500.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862500.h5",
+    "group": "",
+    "start": 0,
+    "steps": 645
+  },
+  {
+    "seed": 862501,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862501.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862501.h5",
+    "group": "",
+    "start": 0,
+    "steps": 602
+  },
+  {
+    "seed": 862502,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862502.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862502.h5",
+    "group": "",
+    "start": 0,
+    "steps": 633
+  },
+  {
+    "seed": 862503,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862503.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862503.h5",
+    "group": "",
+    "start": 0,
+    "steps": 598
+  },
+  {
+    "seed": 862504,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862504.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862504.h5",
+    "group": "",
+    "start": 0,
+    "steps": 598
+  },
+  {
+    "seed": 862505,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862505.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862505.h5",
+    "group": "",
+    "start": 0,
+    "steps": 527
+  },
+  {
+    "seed": 862506,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862506.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862506.h5",
+    "group": "",
+    "start": 0,
+    "steps": 702
+  },
+  {
+    "seed": 862507,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862507.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862507.h5",
+    "group": "",
+    "start": 0,
+    "steps": 567
+  },
+  {
+    "seed": 862508,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862508.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862508.h5",
+    "group": "",
+    "start": 0,
+    "steps": 601
+  },
+  {
+    "seed": 862509,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-862509.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-862509.h5",
+    "group": "",
+    "start": 0,
+    "steps": 576
+  },
+  {
+    "seed": 872610,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872610.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872610.h5",
+    "group": "",
+    "start": 231,
+    "steps": 745
+  },
+  {
+    "seed": 872611,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872611.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872611.h5",
+    "group": "",
+    "start": 165,
+    "steps": 722
+  },
+  {
+    "seed": 872612,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872612.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872612.h5",
+    "group": "",
+    "start": 209,
+    "steps": 737
+  },
+  {
+    "seed": 872613,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872613.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872613.h5",
+    "group": "",
+    "start": 152,
+    "steps": 699
+  },
+  {
+    "seed": 872614,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872614.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872614.h5",
+    "group": "",
+    "start": 202,
+    "steps": 670
+  },
+  {
+    "seed": 872615,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872615.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872615.h5",
+    "group": "",
+    "start": 220,
+    "steps": 769
+  },
+  {
+    "seed": 872616,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872616.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872616.h5",
+    "group": "",
+    "start": 299,
+    "steps": 818
+  },
+  {
+    "seed": 872617,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872617.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872617.h5",
+    "group": "",
+    "start": 148,
+    "steps": 623
+  },
+  {
+    "seed": 872618,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872618.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872618.h5",
+    "group": "",
+    "start": 262,
+    "steps": 844
+  },
+  {
+    "seed": 872619,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/sources/seed-872619.npz",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/rgb/seed-872619.h5",
+    "group": "",
+    "start": 165,
+    "steps": 716
+  },
+  {
+    "seed": 9400000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9400000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9400000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 670
+  },
+  {
+    "seed": 9401000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9401000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9401000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 674
+  },
+  {
+    "seed": 9402000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9402000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9402000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 680
+  },
+  {
+    "seed": 9403000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9403000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9403000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 686
+  },
+  {
+    "seed": 9404000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9404000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9404000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 692
+  },
+  {
+    "seed": 9410000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9410000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9410000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 627
+  },
+  {
+    "seed": 9411000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9411000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9411000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 631
+  },
+  {
+    "seed": 9412000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9412000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9412000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 637
+  },
+  {
+    "seed": 9413000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9413000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9413000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 643
+  },
+  {
+    "seed": 9414000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9414000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9414000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 649
+  },
+  {
+    "seed": 9420000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9420000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9420000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 658
+  },
+  {
+    "seed": 9421000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9421000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9421000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 662
+  },
+  {
+    "seed": 9422000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9422000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9422000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 668
+  },
+  {
+    "seed": 9423000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9423000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9423000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 674
+  },
+  {
+    "seed": 9424000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9424000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9424000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 680
+  },
+  {
+    "seed": 9430000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9430000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9430000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 623
+  },
+  {
+    "seed": 9431000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9431000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9431000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 627
+  },
+  {
+    "seed": 9432000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9432000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9432000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 633
+  },
+  {
+    "seed": 9433000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9433000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9433000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 639
+  },
+  {
+    "seed": 9434000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9434000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9434000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 645
+  },
+  {
+    "seed": 9440000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9440000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9440000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 623
+  },
+  {
+    "seed": 9441000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9441000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9441000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 627
+  },
+  {
+    "seed": 9442000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9442000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9442000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 633
+  },
+  {
+    "seed": 9443000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9443000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9443000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 639
+  },
+  {
+    "seed": 9444000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9444000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9444000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 645
+  },
+  {
+    "seed": 9450000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9450000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9450000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 552
+  },
+  {
+    "seed": 9451000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9451000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9451000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 556
+  },
+  {
+    "seed": 9452000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9452000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9452000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 562
+  },
+  {
+    "seed": 9453000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9453000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9453000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 568
+  },
+  {
+    "seed": 9454000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9454000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9454000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 574
+  },
+  {
+    "seed": 9460000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9460000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9460000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 727
+  },
+  {
+    "seed": 9461000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9461000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9461000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 731
+  },
+  {
+    "seed": 9462000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9462000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9462000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 737
+  },
+  {
+    "seed": 9463000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9463000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9463000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 743
+  },
+  {
+    "seed": 9464000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9464000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9464000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 749
+  },
+  {
+    "seed": 9470000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9470000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9470000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 592
+  },
+  {
+    "seed": 9471000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9471000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9471000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 596
+  },
+  {
+    "seed": 9472000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9472000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9472000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 602
+  },
+  {
+    "seed": 9473000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9473000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9473000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 608
+  },
+  {
+    "seed": 9474000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9474000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9474000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 614
+  },
+  {
+    "seed": 9480001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9480001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9480001.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 626
+  },
+  {
+    "seed": 9481000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9481000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9481000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 630
+  },
+  {
+    "seed": 9482000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9482000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9482000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 636
+  },
+  {
+    "seed": 9483000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9483000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9483000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 642
+  },
+  {
+    "seed": 9484000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9484000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9484000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 648
+  },
+  {
+    "seed": 9490003,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9490003.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9490003.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 601
+  },
+  {
+    "seed": 9491002,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9491002.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9491002.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 605
+  },
+  {
+    "seed": 9492000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9492000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9492000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 611
+  },
+  {
+    "seed": 9493000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9493000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9493000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 617
+  },
+  {
+    "seed": 9494000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9494000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9494000.h5",
+    "group": "observations",
+    "start": 0,
+    "steps": 623
+  },
+  {
+    "seed": 9500000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9500000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9500000.h5",
+    "group": "observations",
+    "start": 240,
+    "steps": 770
+  },
+  {
+    "seed": 9501000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9501000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9501000.h5",
+    "group": "observations",
+    "start": 244,
+    "steps": 774
+  },
+  {
+    "seed": 9502000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9502000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9502000.h5",
+    "group": "observations",
+    "start": 250,
+    "steps": 780
+  },
+  {
+    "seed": 9503000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9503000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9503000.h5",
+    "group": "observations",
+    "start": 256,
+    "steps": 786
+  },
+  {
+    "seed": 9504000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9504000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9504000.h5",
+    "group": "observations",
+    "start": 262,
+    "steps": 792
+  },
+  {
+    "seed": 9510000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9510000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9510000.h5",
+    "group": "observations",
+    "start": 174,
+    "steps": 747
+  },
+  {
+    "seed": 9511000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9511000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9511000.h5",
+    "group": "observations",
+    "start": 178,
+    "steps": 751
+  },
+  {
+    "seed": 9512000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9512000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9512000.h5",
+    "group": "observations",
+    "start": 184,
+    "steps": 757
+  },
+  {
+    "seed": 9513000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9513000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9513000.h5",
+    "group": "observations",
+    "start": 190,
+    "steps": 763
+  },
+  {
+    "seed": 9514000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9514000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9514000.h5",
+    "group": "observations",
+    "start": 196,
+    "steps": 769
+  },
+  {
+    "seed": 9520000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9520000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9520000.h5",
+    "group": "observations",
+    "start": 218,
+    "steps": 762
+  },
+  {
+    "seed": 9521000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9521000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9521000.h5",
+    "group": "observations",
+    "start": 222,
+    "steps": 766
+  },
+  {
+    "seed": 9522000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9522000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9522000.h5",
+    "group": "observations",
+    "start": 228,
+    "steps": 772
+  },
+  {
+    "seed": 9523000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9523000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9523000.h5",
+    "group": "observations",
+    "start": 234,
+    "steps": 778
+  },
+  {
+    "seed": 9524000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9524000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9524000.h5",
+    "group": "observations",
+    "start": 240,
+    "steps": 784
+  },
+  {
+    "seed": 9530000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9530000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9530000.h5",
+    "group": "observations",
+    "start": 161,
+    "steps": 724
+  },
+  {
+    "seed": 9531000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9531000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9531000.h5",
+    "group": "observations",
+    "start": 165,
+    "steps": 728
+  },
+  {
+    "seed": 9532000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9532000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9532000.h5",
+    "group": "observations",
+    "start": 171,
+    "steps": 734
+  },
+  {
+    "seed": 9533000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9533000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9533000.h5",
+    "group": "observations",
+    "start": 177,
+    "steps": 740
+  },
+  {
+    "seed": 9534000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9534000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9534000.h5",
+    "group": "observations",
+    "start": 183,
+    "steps": 746
+  },
+  {
+    "seed": 9540002,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9540002.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9540002.h5",
+    "group": "observations",
+    "start": 211,
+    "steps": 695
+  },
+  {
+    "seed": 9541001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9541001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9541001.h5",
+    "group": "observations",
+    "start": 215,
+    "steps": 699
+  },
+  {
+    "seed": 9542000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9542000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9542000.h5",
+    "group": "observations",
+    "start": 221,
+    "steps": 705
+  },
+  {
+    "seed": 9543000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9543000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9543000.h5",
+    "group": "observations",
+    "start": 227,
+    "steps": 711
+  },
+  {
+    "seed": 9544000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9544000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9544000.h5",
+    "group": "observations",
+    "start": 233,
+    "steps": 717
+  },
+  {
+    "seed": 9550000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9550000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9550000.h5",
+    "group": "observations",
+    "start": 229,
+    "steps": 794
+  },
+  {
+    "seed": 9551000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9551000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9551000.h5",
+    "group": "observations",
+    "start": 233,
+    "steps": 798
+  },
+  {
+    "seed": 9552000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9552000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9552000.h5",
+    "group": "observations",
+    "start": 239,
+    "steps": 804
+  },
+  {
+    "seed": 9553001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9553001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9553001.h5",
+    "group": "observations",
+    "start": 245,
+    "steps": 810
+  },
+  {
+    "seed": 9554000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9554000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9554000.h5",
+    "group": "observations",
+    "start": 251,
+    "steps": 816
+  },
+  {
+    "seed": 9560000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9560000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9560000.h5",
+    "group": "observations",
+    "start": 308,
+    "steps": 843
+  },
+  {
+    "seed": 9561000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9561000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9561000.h5",
+    "group": "observations",
+    "start": 312,
+    "steps": 847
+  },
+  {
+    "seed": 9562000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9562000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9562000.h5",
+    "group": "observations",
+    "start": 318,
+    "steps": 853
+  },
+  {
+    "seed": 9563000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9563000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9563000.h5",
+    "group": "observations",
+    "start": 324,
+    "steps": 859
+  },
+  {
+    "seed": 9564000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9564000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9564000.h5",
+    "group": "observations",
+    "start": 330,
+    "steps": 865
+  },
+  {
+    "seed": 9570000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9570000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9570000.h5",
+    "group": "observations",
+    "start": 157,
+    "steps": 648
+  },
+  {
+    "seed": 9571000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9571000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9571000.h5",
+    "group": "observations",
+    "start": 161,
+    "steps": 652
+  },
+  {
+    "seed": 9572000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9572000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9572000.h5",
+    "group": "observations",
+    "start": 167,
+    "steps": 658
+  },
+  {
+    "seed": 9573000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9573000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9573000.h5",
+    "group": "observations",
+    "start": 173,
+    "steps": 664
+  },
+  {
+    "seed": 9574000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9574000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9574000.h5",
+    "group": "observations",
+    "start": 179,
+    "steps": 670
+  },
+  {
+    "seed": 9580001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9580001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9580001.h5",
+    "group": "observations",
+    "start": 271,
+    "steps": 869
+  },
+  {
+    "seed": 9581001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9581001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9581001.h5",
+    "group": "observations",
+    "start": 275,
+    "steps": 873
+  },
+  {
+    "seed": 9582000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9582000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9582000.h5",
+    "group": "observations",
+    "start": 281,
+    "steps": 879
+  },
+  {
+    "seed": 9583000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9583000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9583000.h5",
+    "group": "observations",
+    "start": 287,
+    "steps": 885
+  },
+  {
+    "seed": 9584001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9584001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9584001.h5",
+    "group": "observations",
+    "start": 293,
+    "steps": 891
+  },
+  {
+    "seed": 9590000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9590000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9590000.h5",
+    "group": "observations",
+    "start": 174,
+    "steps": 741
+  },
+  {
+    "seed": 9591001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9591001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9591001.h5",
+    "group": "observations",
+    "start": 178,
+    "steps": 745
+  },
+  {
+    "seed": 9592000,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9592000.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9592000.h5",
+    "group": "observations",
+    "start": 184,
+    "steps": 751
+  },
+  {
+    "seed": 9593001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9593001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9593001.h5",
+    "group": "observations",
+    "start": 190,
+    "steps": 757
+  },
+  {
+    "seed": 9594001,
+    "actions": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9594001.h5",
+    "images": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/data/9594001.h5",
+    "group": "observations",
+    "start": 196,
+    "steps": 763
+  }
+]

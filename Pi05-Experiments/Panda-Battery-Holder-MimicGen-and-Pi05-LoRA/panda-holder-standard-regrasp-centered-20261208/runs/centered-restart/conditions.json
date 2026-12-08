@@ -1,0 +1,1 @@
+{"augmented_sizes":[100],"training_seed":777,"rank":32,"batch":8,"evaluation_seeds_inclusive":[0,49],"experiments":{"centered":{"source_count":10,"checkpoints":[2000]}}}

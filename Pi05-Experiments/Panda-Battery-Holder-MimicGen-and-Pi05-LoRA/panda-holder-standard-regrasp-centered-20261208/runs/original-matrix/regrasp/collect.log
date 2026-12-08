@@ -1,0 +1,1059 @@
+regrasp: 20 original + 100 augmented
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...
+Got error: No module named 'robosuite_task_zoo'
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 142.69it/s]
+
+DataGenerator: done loading
+
+100%|██████████| 1/1 [00:00<00:00, 108.48it/s]
+100%|██████████| 1/1 [00:00<00:00, 86.24it/s]
+
+DataGenerator: done loading
+
+
+DataGenerator: done loading
+
+VERIFIED 1 5 12105000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 292.35it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 5 12205000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 493.97it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 5 12005000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 482.49it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 5 12505000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.37it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 5 12305000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 480.78it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 5 12405000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 455.70it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 5 12705000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 310.14it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 5 12805000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 457.39it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 5 12605000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 453.05it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 5 12905000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 489.82it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 5 13105000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 425.26it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 5 13005000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 473.61it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 5 13205000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 474.09it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 5 13305000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 453.88it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 5 13405000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 497.31it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 5 13505000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 441.60it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 5 13705000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 487.31it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 5 13605000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 457.89it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 6 12006000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 492.75it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 5 13805001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 477.06it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 5 13905004 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 511.19it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 6 12106000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 504.97it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 6 12206000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 508.52it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 6 12306000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 451.39it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 6 12506000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 180.26it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 6 12406000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 478.69it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 6 12606000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 464.28it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 6 12706000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 449.45it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 6 12806000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 503.40it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 6 12906000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 441.32it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 6 13106000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 158.26it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 6 13006000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 463.46it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 6 13206000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 446.82it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 6 13306000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 447.15it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 6 13406001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 464.85it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 6 13506002 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 441.60it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 6 13706000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 339.37it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 6 13606000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 428.08it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 7 12007000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 495.20it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 6 13806000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 460.91it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 6 13906001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 485.28it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 7 12107000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 500.22it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 7 12207000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 478.20it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 7 12307000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.63it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 7 12507000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 465.83it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 7 12407000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 470.42it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 7 12607000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 480.01it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 7 12707000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 451.58it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 7 12807001 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 296.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 7 12907004 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 485.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 7 13007000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 459.95it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 7 13107000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 180.12it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 7 13207000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 453.14it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 7 13307000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 455.11it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 7 13407000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 434.87it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 7 13507000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 277.05it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 7 13707000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 510.50it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 7 13607000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 475.44it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 7 13907000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 495.55it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 8 12008000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 468.38it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 7 13807002 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 514.32it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 8 12108000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 487.94it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 8 12308000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 528.05it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 8 12208000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 501.53it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 8 12508000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 516.41it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 8 12408000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 443.70it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 8 12608000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 430.27it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 8 12708000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 443.33it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 8 12808000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 242.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 8 12908003 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 467.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 8 13008000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 502.67it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 8 13108000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 457.74it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 8 13208000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 502.43it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 8 13308000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 471.91it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 8 13408000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 503.88it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 8 13508001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 486.86it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 8 13708000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 508.40it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 8 13608000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 458.29it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 9 12009000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 491.71it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 8 13808000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 460.51it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 8 13908002 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 472.92it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 9 12109000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 176.95it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 9 12309000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.00it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 9 12209000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 403.22it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 9 12509000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.53it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 9 12409000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 483.05it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 9 12609000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 425.08it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 9 12709000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 418.09it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 9 12809000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 455.21it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 9 12909002 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 476.25it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 9 13009000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 366.15it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 9 13109000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 334.15it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 9 13209000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 409.64it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 9 13309000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 453.59it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 9 13409000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 319.30it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 9 13709000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 449.07it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 9 13609000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 501.77it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 9 13509003 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 477.98it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 10 12010000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 461.22it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 9 13809000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 468.01it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 9 13909000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 493.74it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 10 12110000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 466.45it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 10 12310000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 506.50it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 10 12210000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 467.75it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 10 12510000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 495.14it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 10 12410000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 460.56it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 10 12610000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 507.23it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 10 12710000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 503.16it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 10 12810000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 463.00it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 10 12910001 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 486.41it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 10 13110000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 429.22it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 10 13010000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 468.17it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 10 13210000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 497.90it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 10 13310000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 485.23it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 10 13410000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 489.25it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 10 13710000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 436.63it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 10 13510003 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 459.75it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 10 13610000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 509.02it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 10 13910000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 496.66it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 11 12011000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 364.12it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 10 13810001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 456.50it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 11 12111000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 444.03it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 11 12211000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 522.33it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 11 12311000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 494.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 11 12511000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 511.69it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 11 12411000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 474.31it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 11 12611000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.27it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 11 12711000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 469.16it/s]
+
+DataGenerator: done loading
+
+VERIFIED 8 11 12811000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 389.26it/s]
+
+DataGenerator: done loading
+
+VERIFIED 9 11 12911000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 468.53it/s]
+
+DataGenerator: done loading
+
+VERIFIED 10 11 13011000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 450.95it/s]
+
+DataGenerator: done loading
+
+VERIFIED 11 11 13111000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 482.99it/s]
+
+DataGenerator: done loading
+
+VERIFIED 12 11 13211000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 464.18it/s]
+
+DataGenerator: done loading
+
+VERIFIED 13 11 13311000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 468.74it/s]
+
+DataGenerator: done loading
+
+VERIFIED 14 11 13411001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 511.88it/s]
+
+DataGenerator: done loading
+
+VERIFIED 15 11 13511000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 431.38it/s]
+
+DataGenerator: done loading
+
+VERIFIED 17 11 13711000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 464.23it/s]
+
+DataGenerator: done loading
+
+VERIFIED 16 11 13611000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 459.85it/s]
+
+DataGenerator: done loading
+
+VERIFIED 18 11 13811000 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 504.06it/s]
+
+DataGenerator: done loading
+
+VERIFIED 19 11 13911001 recovery True
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 186.25it/s]
+
+DataGenerator: done loading
+
+VERIFIED 0 12 12012000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 477.22it/s]
+
+DataGenerator: done loading
+
+VERIFIED 1 12 12112000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 479.13it/s]
+
+DataGenerator: done loading
+
+VERIFIED 3 12 12312000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 446.96it/s]
+
+DataGenerator: done loading
+
+VERIFIED 2 12 12212000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 483.94it/s]
+
+DataGenerator: done loading
+
+VERIFIED 4 12 12412000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 187.83it/s]
+
+DataGenerator: done loading
+
+VERIFIED 5 12 12512000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 500.99it/s]
+
+DataGenerator: done loading
+
+VERIFIED 6 12 12612000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 334.34it/s]
+
+DataGenerator: done loading
+
+VERIFIED 7 12 12712000 recovery False
+
+DataGenerator: loading dataset at path /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_20src_regrasp_mimicgen_aug100_20261207/dataset/mimicgen_sources.hdf5...
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 456.00it/s]
+
+DataGenerator: done loading

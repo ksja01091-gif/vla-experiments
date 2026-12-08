@@ -1,0 +1,154 @@
+standard 300 10000 TRAIN
+standard 300 10000 EVAL 50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+1/50 seed=3 grasp=True lift=True place=False
+2/50 seed=2 grasp=True lift=True place=False
+3/50 seed=7 grasp=True lift=False place=False
+4/50 seed=4 grasp=False lift=False place=False
+5/50 seed=5 grasp=False lift=False place=False
+6/50 seed=0 grasp=False lift=False place=False
+7/50 seed=1 grasp=False lift=False place=False
+8/50 seed=6 grasp=False lift=False place=False
+9/50 seed=8 grasp=True lift=True place=False
+10/50 seed=9 grasp=False lift=False place=False
+11/50 seed=12 grasp=True lift=True place=False
+12/50 seed=11 grasp=False lift=False place=False
+13/50 seed=10 grasp=False lift=False place=False
+14/50 seed=13 grasp=False lift=False place=False
+15/50 seed=14 grasp=False lift=False place=False
+16/50 seed=15 grasp=False lift=False place=False
+17/50 seed=16 grasp=False lift=False place=False
+18/50 seed=17 grasp=False lift=False place=False
+19/50 seed=18 grasp=False lift=False place=False
+20/50 seed=20 grasp=False lift=False place=False
+21/50 seed=19 grasp=False lift=False place=False
+22/50 seed=21 grasp=False lift=False place=False
+23/50 seed=22 grasp=False lift=False place=False
+24/50 seed=23 grasp=False lift=False place=False
+25/50 seed=24 grasp=False lift=False place=False
+26/50 seed=25 grasp=False lift=False place=False
+27/50 seed=26 grasp=False lift=False place=False
+28/50 seed=27 grasp=False lift=False place=False
+29/50 seed=28 grasp=False lift=False place=False
+30/50 seed=29 grasp=False lift=False place=False
+31/50 seed=31 grasp=False lift=False place=False
+32/50 seed=30 grasp=False lift=False place=False
+33/50 seed=32 grasp=False lift=False place=False
+34/50 seed=33 grasp=False lift=False place=False
+35/50 seed=34 grasp=False lift=False place=False
+36/50 seed=35 grasp=False lift=False place=False
+37/50 seed=36 grasp=False lift=False place=False
+38/50 seed=39 grasp=False lift=False place=False
+39/50 seed=38 grasp=False lift=False place=False
+40/50 seed=37 grasp=False lift=False place=False
+41/50 seed=40 grasp=False lift=False place=False
+42/50 seed=41 grasp=False lift=False place=False
+43/50 seed=42 grasp=False lift=False place=False
+44/50 seed=45 grasp=False lift=False place=False
+45/50 seed=44 grasp=False lift=False place=False
+46/50 seed=43 grasp=False lift=False place=False
+47/50 seed=46 grasp=False lift=False place=False
+48/50 seed=47 grasp=False lift=False place=False
+49/50 seed=48 grasp=False lift=False place=False
+50/50 seed=49 grasp=True lift=True place=False
+FINAL {'grasped': 6, 'lifted': 5, 'placed': 0, 'success': 0, 'episodes': 50, 'success_pct': 0, 'eval_seeds': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49], 'evaluation_seconds_this_invocation': 1151.6429683119059}
+standard 300 50000 TRAIN
+standard 300 50000 EVAL 50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+1/50 seed=7 grasp=True lift=True place=False
+2/50 seed=6 grasp=True lift=False place=False
+3/50 seed=5 grasp=False lift=False place=False
+4/50 seed=3 grasp=False lift=False place=False
+5/50 seed=1 grasp=False lift=False place=False
+6/50 seed=0 grasp=False lift=False place=False
+7/50 seed=2 grasp=False lift=False place=False
+8/50 seed=4 grasp=False lift=False place=False
+9/50 seed=9 grasp=True lift=True place=False
+10/50 seed=8 grasp=False lift=False place=False
+11/50 seed=12 grasp=False lift=False place=False
+12/50 seed=10 grasp=False lift=False place=False
+13/50 seed=13 grasp=False lift=False place=False
+14/50 seed=11 grasp=True lift=False place=False
+15/50 seed=15 grasp=False lift=False place=False
+16/50 seed=14 grasp=False lift=False place=False
+17/50 seed=16 grasp=False lift=False place=False
+18/50 seed=17 grasp=False lift=False place=False
+19/50 seed=23 grasp=True lift=True place=False
+20/50 seed=18 grasp=False lift=False place=False
+21/50 seed=22 grasp=False lift=False place=False
+22/50 seed=19 grasp=False lift=False place=False
+23/50 seed=20 grasp=False lift=False place=False
+24/50 seed=21 grasp=False lift=False place=False
+25/50 seed=24 grasp=False lift=False place=False
+26/50 seed=25 grasp=False lift=False place=False
+27/50 seed=26 grasp=False lift=False place=False
+28/50 seed=30 grasp=False lift=False place=False
+29/50 seed=27 grasp=False lift=False place=False
+30/50 seed=28 grasp=True lift=False place=False
+31/50 seed=29 grasp=False lift=False place=False
+32/50 seed=31 grasp=False lift=False place=False
+33/50 seed=32 grasp=False lift=False place=False
+34/50 seed=33 grasp=False lift=False place=False
+35/50 seed=34 grasp=False lift=False place=False
+36/50 seed=35 grasp=False lift=False place=False
+37/50 seed=36 grasp=False lift=False place=False
+38/50 seed=37 grasp=False lift=False place=False
+39/50 seed=38 grasp=False lift=False place=False
+40/50 seed=39 grasp=False lift=False place=False
+41/50 seed=40 grasp=False lift=False place=False
+42/50 seed=41 grasp=False lift=False place=False
+43/50 seed=42 grasp=False lift=False place=False
+44/50 seed=43 grasp=False lift=False place=False
+45/50 seed=44 grasp=False lift=False place=False
+46/50 seed=46 grasp=False lift=False place=False
+47/50 seed=45 grasp=False lift=False place=False
+48/50 seed=47 grasp=False lift=False place=False
+49/50 seed=48 grasp=False lift=False place=False
+50/50 seed=49 grasp=False lift=False place=False
+FINAL {'grasped': 6, 'lifted': 3, 'placed': 0, 'success': 0, 'episodes': 50, 'success_pct': 0, 'eval_seeds': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49], 'evaluation_seconds_this_invocation': 1171.1574196589645}

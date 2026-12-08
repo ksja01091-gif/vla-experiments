@@ -1,0 +1,30 @@
+2026-12-08T12:47:33+09:00 SOURCES
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...
+Got error: No module named 'robosuite_task_zoo'
+source replay verified: 1/10, seed=862500
+source 862501: gain=0.65, placed=False, center error=9.48 mm
+source 862501: gain=0.35, placed=False, center error=9.45 mm
+source 862501: gain=0.9, placed=False, center error=9.49 mm
+Traceback (most recent call last):
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_centered10_aug100_2k_20261208/center_sources.py", line 100, in <module>
+    main()
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_centered10_aug100_2k_20261208/center_sources.py", line 73, in main
+    record, trace = aligned_rollout(mod, original)
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_centered10_aug100_2k_20261208/center_sources.py", line 39, in aligned_rollout
+    raise ValueError(f"Matched source {seed} needs review after midpoint correction")
+ValueError: Matched source 862501 needs review after midpoint correction
+2026-12-08T12:51:10+09:00 SOURCES
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...
+Got error: No module named 'robosuite_task_zoo'
+source replay verified: 1/10, seed=862500
+source 862501: height=15.0 mm, offset=-18.0 mm, placed=True, center error=2.30 mm, xyz=[1.43, 1.74, 0.5]
+source replay verified: 2/10, seed=862501
+source 862502: height=16.0 mm, offset=6.0 mm, placed=True, center error=0.19 mm, xyz=[0.04, -0.19, -0.02]
+source replay verified: 3/10, seed=862502
+source 862503: height=16.0 mm, offset=6.0 mm, placed=True, center error=0.16 mm, xyz=[0.11, -0.12, -0.01]

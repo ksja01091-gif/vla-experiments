@@ -1,0 +1,11 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+WARNING: robosuite task zoo environments not imported, possibly because robosuite_task_zoo is not installed...
+Got error: No module named 'robosuite_task_zoo'
+Traceback (most recent call last):
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_three_grasp_protocols_aug100_300_500_20261207/center_sources.py", line 79, in <module>
+    main()
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_three_grasp_protocols_aug100_300_500_20261207/center_sources.py", line 54, in main
+    raise ValueError(f"Matched source {seed} needs review: placed={record['placed']}, center error={err:.4f} m")
+ValueError: Matched source 862501 needs review: placed=True, center error=0.0093 m

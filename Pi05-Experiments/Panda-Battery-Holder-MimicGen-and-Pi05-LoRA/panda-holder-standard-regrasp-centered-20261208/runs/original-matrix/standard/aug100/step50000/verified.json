@@ -1,0 +1,8 @@
+{
+  "step": 50000,
+  "split_sha256": "92189662ab47ce3ee0dd06cbdb3e4d8a8fd747bbcd4e444b56cc9f52dcecba79",
+  "reused": "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_pi05_aug100_8k16k_20261206/step50000",
+  "grasped": 13,
+  "lifted": 10,
+  "placed": 5
+}

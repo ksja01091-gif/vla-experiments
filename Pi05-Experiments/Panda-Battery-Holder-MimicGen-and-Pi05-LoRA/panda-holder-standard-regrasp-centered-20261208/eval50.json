@@ -1,0 +1,110 @@
+[
+  {
+    "group": "standard",
+    "original": 10,
+    "augmented": 100,
+    "steps": 10000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/standard/aug100/step10000/verified.json",
+    "grasped": 6,
+    "lifted": 4,
+    "placed": 1
+  },
+  {
+    "group": "standard",
+    "original": 10,
+    "augmented": 100,
+    "steps": 50000,
+    "episodes": 50,
+    "reused": true,
+    "path": "runs/original-matrix/standard/aug100/step50000/verified.json",
+    "grasped": 13,
+    "lifted": 10,
+    "placed": 5
+  },
+  {
+    "group": "standard",
+    "original": 10,
+    "augmented": 300,
+    "steps": 10000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/standard/aug300/step10000/verified.json",
+    "grasped": 6,
+    "lifted": 5,
+    "placed": 0
+  },
+  {
+    "group": "standard",
+    "original": 10,
+    "augmented": 300,
+    "steps": 50000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/standard/aug300/step50000/verified.json",
+    "grasped": 6,
+    "lifted": 3,
+    "placed": 0
+  },
+  {
+    "group": "regrasp",
+    "original": 20,
+    "augmented": 100,
+    "steps": 2000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/regrasp/aug100/step2000/verified.json",
+    "grasped": 6,
+    "lifted": 2,
+    "placed": 0
+  },
+  {
+    "group": "regrasp",
+    "original": 20,
+    "augmented": 100,
+    "steps": 4000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/regrasp/aug100/step4000/verified.json",
+    "grasped": 5,
+    "lifted": 4,
+    "placed": 1
+  },
+  {
+    "group": "regrasp",
+    "original": 20,
+    "augmented": 100,
+    "steps": 8000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/regrasp/aug100/step8000/verified.json",
+    "grasped": 6,
+    "lifted": 1,
+    "placed": 0
+  },
+  {
+    "group": "regrasp",
+    "original": 20,
+    "augmented": 100,
+    "steps": 30000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/regrasp/aug100/step30000/verified.json",
+    "grasped": 13,
+    "lifted": 7,
+    "placed": 2
+  },
+  {
+    "group": "regrasp",
+    "original": 20,
+    "augmented": 100,
+    "steps": 50000,
+    "episodes": 50,
+    "reused": false,
+    "path": "runs/original-matrix/regrasp/aug100/step50000/verified.json",
+    "grasped": 14,
+    "lifted": 10,
+    "placed": 1
+  }
+]
