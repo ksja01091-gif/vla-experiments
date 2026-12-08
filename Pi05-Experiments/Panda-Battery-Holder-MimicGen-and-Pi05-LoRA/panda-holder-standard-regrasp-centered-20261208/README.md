@@ -19,6 +19,6 @@
 
 원본 시범 3/10판의 재생 검증 결과를 확보했다. 두 번째 시범은 시작 배치를 맞추고 집게 높이를 6mm 올려 중심 오차를 9.3mm에서 2.30mm로 낮췄다. 4mm 미만 판정과 들어 옮기는 재생 검증을 통과했다.
 
-[로그와 코드](runs/centered-restart/) · [검증된 50판 비교 CSV](eval50.csv) · [팀 W&B](https://forge.coreweave.com/wandb/gist-infonet/xenoarm-proposal/runs/panda-holder-three-protocols-hpc-snapshot-20261208)
+[로그와 코드](runs/centered-restart/) · [검증된 50판 비교 CSV](eval50.csv) · [팀 W&B](https://wandb.ai/gist-infonet/xenoarm-proposal/runs/ppcybljp)
 
-기록 당시 미완료 상태는 각 작업의 학습 이력, 시범 진행률과 로그에서 확인할 수 있다. 학습용 배열과 결과 영상, 체크포인트는 반납 전 로컬 아카이브에 보존한다.
+기록 당시 미완료 상태는 각 작업의 학습 이력, 시범 진행률과 로그에서 확인할 수 있다. 학습 데이터와 체크포인트는 반납 전 로컬 아카이브에 보존했다. 새로 평가한 8개 조건의 영상 총 400개는 각 스텝의 videos 폴더에서 볼 수 있다.
