@@ -1,0 +1,15 @@
+{
+  "schema": "xenoarm-canonical-1",
+  "layout": "openpi",
+  "lerobot_api": "v2",
+  "repo_id": "xenoarm_holder_audit/panda_centered10_aug100",
+  "episodes": 110,
+  "frames": 67727,
+  "created": "2026-12-15T09:07:00+0000",
+  "task": "pick_place_battery_holder_two_tables",
+  "source_split_sha256": "e510c1a08cb2bac567f6cbd365cb6a6ef5c78004fd69100673a01397ec248543",
+  "source_count": 10,
+  "augmented_count": 100,
+  "pose": "recomputed from saved arm joints in the original MuJoCo model",
+  "dataset_path": "/dev/shm/jovyan-holder110.JYSn5Jc6/lerobot-data/xenoarm_holder_audit/panda_centered10_aug100"
+}

@@ -1,0 +1,50 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Traceback (most recent call last):
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_centered_openpi_110/convert_observations.py", line 99, in <module>
+    main()
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_centered_openpi_110/convert_observations.py", line 79, in main
+    np.testing.assert_allclose(pos,ref_eef,atol=5e-7,rtol=0)
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=0, atol=5e-07
+
+Mismatched elements: 1674 / 2385 (70.2%)
+Max absolute difference: 0.00038008
+Max relative difference: 0.2206404
+ x: array([[ 0.706803, -0.009102,  1.015048],
+       [ 0.701774, -0.013192,  1.01317 ],
+       [ 0.694623, -0.015864,  1.011546],...
+ y: array([[ 0.706803, -0.009102,  1.015048],
+       [ 0.702047, -0.012999,  1.013255],
+       [ 0.694888, -0.015836,  1.011586],...
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/source/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+ORIGINAL FK CHECK 862500 0.499 mm
+ORIGINAL FK CHECK 862501 0.578 mm
+ORIGINAL FK CHECK 862502 0.454 mm
+ORIGINAL FK CHECK 862503 0.453 mm
+ORIGINAL FK CHECK 862504 0.326 mm
+ORIGINAL FK CHECK 862505 0.46 mm
+ORIGINAL FK CHECK 862506 0.443 mm
+ORIGINAL FK CHECK 862507 0.47 mm
+ORIGINAL FK CHECK 862508 0.409 mm
+ORIGINAL FK CHECK 862509 0.481 mm
+CONVERTED OBSERVATIONS 10 /110
+CONVERTED OBSERVATIONS 20 /110
+CONVERTED OBSERVATIONS 30 /110
+CONVERTED OBSERVATIONS 40 /110
+CONVERTED OBSERVATIONS 50 /110
+CONVERTED OBSERVATIONS 60 /110
+CONVERTED OBSERVATIONS 70 /110
+CONVERTED OBSERVATIONS 80 /110
+CONVERTED OBSERVATIONS 90 /110
+CONVERTED OBSERVATIONS 100 /110
+CONVERTED OBSERVATIONS 110 /110

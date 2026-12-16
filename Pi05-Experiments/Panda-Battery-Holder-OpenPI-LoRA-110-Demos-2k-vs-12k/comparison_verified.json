@@ -1,0 +1,14 @@
+{
+  "2000": {
+    "grasped": 10,
+    "lifted": 8,
+    "placed": 4,
+    "episodes": 50
+  },
+  "12000": {
+    "grasped": 17,
+    "lifted": 17,
+    "placed": 10,
+    "episodes": 50
+  }
+}

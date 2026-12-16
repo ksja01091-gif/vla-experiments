@@ -1,0 +1,12 @@
+{
+  "run": "pi05__teacher__panda_k110_r32",
+  "seed": 777,
+  "optim_variant": null,
+  "steps": 12000,
+  "planned_steps": 12000,
+  "seconds": 70177.53429675102,
+  "first_loss": 0.13180715307593346,
+  "last_loss": 0.007544303797185421,
+  "seconds_per_step": 5.848127858062585,
+  "loss_ratio": 0.05723743834175057
+}

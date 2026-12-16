@@ -1,0 +1,59 @@
+INFO:datasets:PyTorch version 2.7.1 available.
+INFO:datasets:Polars version 1.30.0 available.
+INFO:datasets:JAX version 0.5.3 available.
+INFO:root:Norm stats not found in /dev/shm/jovyan-holder110.JYSn5Jc6/xa-runs/openpi/assets/xa_serve/xenoarm_holder_audit/panda_centered10_aug100, skipping.
+INFO:root:Loaded norm stats from /home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_centered_openpi_110/runs/pi05__teacher__panda_k110_r32/seed777/assets/xenoarm_holder_audit/panda_centered10_aug100
+INFO:root:serving {'server': 'xenoarm', 'action_space': 'ee_delta_si', 'backbone': 'pi05', 'base': '/dev/shm/jovyan-holder110.JYSn5Jc6/xa-runs/models/pi05_libero_pytorch', 'student': None, 'lora': '/home/jovyan/projects/xenoarm_molmoact2_5f1efe4/panda_holder_centered_openpi_110/runs/pi05__teacher__panda_k110_r32/seed777', 'quant': None, 'compile_mode': 'none'}
+INFO:websockets.server:server listening on 127.0.0.1:56359
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open
+INFO:websockets.server:connection open

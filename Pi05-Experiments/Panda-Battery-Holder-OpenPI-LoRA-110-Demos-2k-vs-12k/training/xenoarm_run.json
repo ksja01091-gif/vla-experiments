@@ -1,0 +1,77 @@
+{
+  "run": "pi05__teacher__panda_k110_r32",
+  "backbone": "pi05",
+  "stage": "teacher",
+  "robot": "panda",
+  "shots": 110,
+  "dataset": "xenoarm_holder_audit/panda_centered10_aug100",
+  "base": "/dev/shm/jovyan-holder110.JYSn5Jc6/xa-runs/models/pi05_libero_pytorch",
+  "seed": 777,
+  "optim": {
+    "steps": 12000,
+    "lr": 5e-05,
+    "warmup_steps": 200,
+    "end_lr": 5e-06,
+    "weight_decay": 1e-10,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "grad_clip": 1.0,
+    "log_every": 50,
+    "save_every": null,
+    "seed": 777,
+    "optimizer": "adamw",
+    "warmup_ratio": null,
+    "diverge_factor": 2.0,
+    "diverge_patience": 3
+  },
+  "optim_variant": null,
+  "parameters": {
+    "total_params": 3669841680,
+    "trainable_params": 53084160,
+    "lora_params": 53084160,
+    "trainable_fraction": 0.01446497277779024,
+    "lora_params_by_scope": {
+      "vlm_attn": 7372800,
+      "vlm_ffn": 31850496,
+      "expert_attn": 5013504,
+      "expert_ffn": 8847360
+    }
+  },
+  "lora": {
+    "rank": 32,
+    "alpha": 32.0,
+    "scale": 1.0,
+    "scopes": [
+      "vlm_attn",
+      "vlm_ffn",
+      "expert_attn",
+      "expert_ffn"
+    ]
+  },
+  "batch_size": 32,
+  "code": null,
+  "environment": {
+    "torch": "2.7.1+cu126",
+    "cuda": "12.6",
+    "cuda_device_order": null,
+    "cuda_visible_devices": "0",
+    "devices": {
+      "cuda:0": {
+        "name": "NVIDIA A100-SXM4-40GB",
+        "capability": "8.0",
+        "total_gb": 39.49,
+        "free_gb_at_start": 31.81,
+        "bf16_native": true
+      }
+    }
+  },
+  "norm_stats": {
+    "source": "robot",
+    "file": "/dev/shm/jovyan-holder110.JYSn5Jc6/xa-runs/openpi/assets/xa_pi05__teacher__panda_k110_r32/xenoarm_holder_audit/panda_centered10_aug100/norm_stats.json",
+    "sha256": "e08840bae212990c87038194f77fbf5fa1eba310b01c47787bdc3f22205d507f"
+  },
+  "openpi_repo_id": "xenoarm_holder_audit/panda_centered10_aug100"
+}

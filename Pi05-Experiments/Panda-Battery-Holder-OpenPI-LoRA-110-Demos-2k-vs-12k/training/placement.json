@@ -1,0 +1,23 @@
+{
+  "device": "cuda:0",
+  "teacher_device": null,
+  "micro_batch": null,
+  "batch_size": 32,
+  "accumulation": 1,
+  "step_seconds": 5.762,
+  "peak_gb": {
+    "cuda:0": 21.65
+  },
+  "attempts": [
+    {
+      "micro_batch": 32,
+      "device": "cuda:0",
+      "teacher_device": null,
+      "ok": true,
+      "step_seconds": 5.762,
+      "peak_gb": {
+        "cuda:0": 21.65
+      }
+    }
+  ]
+}
