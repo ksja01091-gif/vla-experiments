@@ -1,5 +1,6 @@
 # 배운 π0.5를 시뮬에서 시험 보기 2판: 사진을 시범 때와 똑같은 방법으로 찍기 (잔상 없애기)
 # 쓰는 법:  python eval6.py 2 24000       (2판 로봇, 24000번 배운 것, 50곳)
+#           python eval6.py 10 24000      (원본 10개로만 배운 로봇, 50곳)
 #           python eval6.py 1 12000 15    (1판 로봇, 12000번 배운 것, 15곳만)
 # ===== 0. 내가 정한 숫자 =====
 import sys
@@ -28,7 +29,7 @@ CAMERA_SPOTS = {                 # 카메라를 세울 곳 [앞뒤, 좌우, 높�
 import os
 import subprocess
 base = os.path.expanduser('~/jungwon/battery_isaac')
-memo = f'{base}/' + {1: 'pi05_110', 2: 'pi05b_110'}[MODEL] + f'/memo_{STEP}.pt'
+memo = f'{base}/' + {1: 'pi05_110', 2: 'pi05b_110', 10: 'pi05b_10'}[MODEL] + f'/memo_{STEP}.pt'
 if not os.path.exists(memo):
     sys.exit(f'배운 파일이 없음: {memo}')
 clean = {k: v for k, v in os.environ.items() if k not in ('PYTHONPATH', 'LD_LIBRARY_PATH')}
@@ -348,7 +349,8 @@ rows = [r.split(',') for r in open(note).read().splitlines()[1:]]
 done = {int(r[0]) for r in rows}        # 전에 하다 멈췄으면 이어서 하기
 if read(5) != b'ready':
     sys.exit('멈춤: π0.5 쪽 답이 이상함')
-print(f'{MODEL}판 로봇, {STEP}번 배움, 쥐는 힘 {FORCE} N, {SPOTS}곳 시험 시작', flush=True)
+who = '원본 10개로만 배운' if MODEL == 10 else f'{MODEL}판'
+print(f'{who} 로봇, {STEP}번 배움, 쥐는 힘 {FORCE} N, {SPOTS}곳 시험 시작', flush=True)
 
 def save_gif(clips):                    # 처음 10곳을 한 화면에 모으기
     clips = clips + [[np.zeros_like(clips[0][0])]] * (-len(clips) % 5)

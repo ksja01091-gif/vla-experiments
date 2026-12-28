@@ -13,7 +13,7 @@ if MODEL == '1':                        # 1판과 2판은 배운 곳이 달라�
 else:
     from train6 import PHOTOS, Robot, base
 
-folder = f'{base}/' + {'1': 'pi05_110', '2': 'pi05b_110'}[MODEL]
+folder = f'{base}/' + {'1': 'pi05_110', '2': 'pi05b_110', '10': 'pi05b_10'}[MODEL]
 setting = json.load(open(f'{folder}/setting.json'))
 assert setting['photos'] == PHOTOS
 robot = Robot(setting['limits'], setting['task'])

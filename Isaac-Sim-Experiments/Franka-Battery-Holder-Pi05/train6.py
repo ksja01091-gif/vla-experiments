@@ -1,6 +1,7 @@
 # π0.5에게 배터리 홀더 옮기기 가르치기 2판: 더 넓게, 더 가까운 미래를 배우기 (3090용)
 # 짧게 시험:  python train6.py test
 # 진짜 학습:  python train6.py train 24000      (24000번 고치기)
+# 원본 10개만: python train6.py train 24000 10   (비교용, 나머지 조건은 똑같음)
 import json
 import os
 import sys
@@ -17,6 +18,8 @@ from lerobot.utils.constants import OBS_LANGUAGE_ATTENTION_MASK, OBS_LANGUAGE_TO
 
 # ===== 0. 내가 정하는 숫자 =====
 DEMOS = 110                             # 110 = 전부, 10 = 원본 10개만
+if len(sys.argv) > 2 and sys.argv[-1] == '10':
+    DEMOS = int(sys.argv.pop())         # 맨 뒤에 10을 붙이면 원본 10개만
 BATCH = 8                               # 한 번에 몇 장면 볼까 (메모리와 관련)
 COLLECT = 1                             # 몇 번 모아서 한 번 고칠까 (8 x 1 = 8장면)
 RATE = 5e-5                             # 한 번에 얼마나 크게 고칠까 (끝으로 갈수록 1/10까지 줄임)
