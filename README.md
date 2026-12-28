@@ -1,6 +1,14 @@
 # VLA 로봇 학습 실험
 
-## 박정원 실험 목차
+## Isaac Sim 실험
+
+MuJoCo 실험과 섞이지 않도록 [Isaac-Sim-Experiments](Isaac-Sim-Experiments/) 폴더에 따로 모았습니다.
+
+| 모델 | 로봇과 실험 | 결과 (시뮬레이션) |
+|---|---|---|
+| π0.5 | [Franka 배터리 홀더 옮기기](Isaac-Sim-Experiments/Franka-Battery-Holder-Pi05/) | 처음 보는 위치 50곳 중 42곳 성공 |
+
+## 박정원 실험 목차 (Isaac Sim 이전)
 
 | 모델 | 로봇과 실험 | 바로 보기 |
 |---|---|---|
