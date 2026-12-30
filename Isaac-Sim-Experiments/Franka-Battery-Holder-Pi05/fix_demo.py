@@ -40,7 +40,7 @@ CAMERA_SPOTS = {                 # 카메라를 세울 곳 [앞뒤, 좌우, 높�
 }
 
 # ===== 1. Isaac Sim 켜고 도구 꺼내기 =====
-busy = subprocess.run(['pgrep', '-af', r'^(\S*python\S*( -u)? (train6|eval6)\.py|bash night\.sh)'],
+busy = subprocess.run(['pgrep', '-af', r'^(\S*python\S*( -u)? (train6?|eval6?|recover|augment)\.py|bash night3\.sh)'],
     capture_output=True, text=True).stdout
 if busy:                                # 밤새 하는 학습을 방해하지 않기
     sys.exit(f'아직 다른 일이 도는 중이라 시작하지 않음:\n{busy}')
@@ -340,7 +340,7 @@ def set_force(newton):                  # 집게의 가장 큰 힘만 바꾸고,
 set_force(FORCE)
 print(f'잡는 곳 {GRIP * 1000:.0f} mm, 쥐는 힘 {FORCE} N', flush=True)
 
-# ===== 9. 시범을 새 자리에 맞추기 (augment5.py와 같음) =====
+# ===== 9. 시범을 새 자리에 맞추기 (augment.py와 같음) =====
 def new_spot(dice):
     while True:
         x, y = dice.uniform(0.05, 0.43), dice.uniform(0.30, 0.47)

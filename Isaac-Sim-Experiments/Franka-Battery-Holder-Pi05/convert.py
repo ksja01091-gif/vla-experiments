@@ -1,6 +1,9 @@
-# 5판 시범 110개를 π0.5가 읽는 모양으로 바꾸기 (원래 시범 파일은 읽기만 함)
+# 시범을 π0.5가 읽는 모양으로 바꾸기 (원래 시범 파일은 읽기만 함)
+# 쓰는 법:  python convert.py B      (110개 + 보통 증강 48개 → data/B)
+#           python convert.py C      (110개 + 고치는 시범 48개 → data/C)
 import json
 import os
+import sys
 from glob import glob
 from multiprocessing import Pool
 import numpy as np
@@ -12,7 +15,11 @@ TASK = 'Pick up the battery holder and place it on the opposite table.'
 SIZE = 224                              # π0.5가 받는 사진 크기 (픽셀)
 
 base = os.path.dirname(os.path.abspath(__file__))
-source, out = f'{base}/augmented5', f'{base}/pi05_data'
+EXTRA = {'B': 'augmented_more/aug_*.npz', 'C': 'fix_demo/fix_*.npz'}       # 로봇마다 더 넣을 시범
+if len(sys.argv) != 2 or sys.argv[1] not in EXTRA:
+    sys.exit('python convert.py B  또는  python convert.py C')
+NAME = sys.argv[1]
+source, out = f'{base}/augmented', f'{base}/data/{NAME}'
 
 def length(path):                       # 시범 하나가 몇 장면인지
     return len(np.load(path)['command'])
@@ -34,10 +41,15 @@ def fill(job):                          # 시범 하나를 자기 자리(first~)
     return state, action
 
 if __name__ == '__main__':
+    if os.path.exists(f'{out}/info.json'):                   # 맨 끝에 만드는 파일이라, 있으면 다 된 것
+        sys.exit(0)
     os.makedirs(out, exist_ok=True)
     demos = sorted(glob(f'{source}/demo*.npz'))
-    files = demos + sorted(glob(f'{source}/aug_*.npz'))      # 원본 10개를 맨 앞에
-    print(f'원본 {len(demos)}개 + 증강 {len(files) - len(demos)}개', flush=True)
+    augs = sorted(glob(f'{source}/aug_*.npz'))
+    more = sorted(glob(f'{base}/{EXTRA[NAME]}'))
+    print(f'로봇 {NAME}: 원본 {len(demos)}개 + 증강 {len(augs)}개 + 추가 {len(more)}개', flush=True)
+    assert (len(demos), len(augs), len(more)) == (10, 100, 48), '시범 수가 맞지 않음'
+    files = demos + augs + more                              # 앞의 110개는 A와 같은 순서
     with Pool(4) as pool:
         sizes = pool.map(length, files, chunksize=1)
         starts = np.cumsum([0] + sizes)                      # 시범마다 시작하는 줄

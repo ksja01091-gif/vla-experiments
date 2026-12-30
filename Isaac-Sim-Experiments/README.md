@@ -4,4 +4,4 @@
 
 | 실험 | 로봇 | 모델 | 결과 (시뮬레이션) |
 |---|---|---|---|
-| [배터리 홀더 옮기기](Franka-Battery-Holder-Pi05/) | Franka Panda | π0.5 + LoRA | 처음 보는 위치 50곳 중 42곳 성공 |
+| [배터리 홀더 옮기기](Franka-Battery-Holder-Pi05/) | Franka Panda | π0.5 + LoRA | 복구 시범 48개를 넣자 못 잡은 상태에서 0/40 → 15/40 성공 (일반 시험 43/50) |
